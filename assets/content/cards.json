@@ -1,6 +1,6 @@
 [
   {
-    "id": "c_e5ab787da3",
+    "id": "c_7b4048a1ea",
     "kind": "news",
     "language": "he",
     "topicTags": [
@@ -8,23 +8,121 @@
       "world",
       "geopolitics"
     ],
-    "headline": "דגל \"ישראל\" עורר סערה בסוריה: \"מייצג את המדינה הדרוזית\"",
+    "headline": "מעל טהרן ומתחת להר: שתי חזיתות באיראן",
     "bullets": [
-      "לבן, שני פסים כחולים - וחמישה כוכבים: לפי הדיווחים הדגל הונף בא-סווידא ע\"י \"המשמר הלאומי\" של מנהיג המתנגדים הדרוזים למשטר א-שרע.",
-      "המושל הסורי תקף: \"מדינות לא מוקמות בתפירת דגלים - אינכם יכולים לתפור לגיטימיות\".",
-      "שנתיים לנפילת משטר אסד, קראו הדרוזים לישראל: \"כבדו את התחייבויותיכם\""
+      "במערכת הביטחון ממתינים עכשיו בדריכות.",
+      "תוצאות הערכת הנזק והאימות המודיעיני יקבעו מה עלה בגורל הבכירים שהותקפו הלילה.",
+      "אבל בזמן שממתינים לתשובות, המבצע כבר בשלב הבא, והוא מתנהל בשתי חזיתות במקביל."
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
     "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T19:26:10.000Z",
+    "publishedAt": "2027-01-02T05:04:16.000Z",
+    "sources": [
+      {
+        "publisher": "Walla",
+        "url": "https://www.walla.co.il/news/israel/383969076",
+        "tier": 1,
+        "publishedAt": "2027-01-02T05:04:16.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://media-proxy-walla.walla.cloud/2027/1/1/videos/1798864342_1280x720/index.m3u8"
+  },
+  {
+    "id": "c_a79340d0c9",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "יוסטון נכנעה לדאלאס נטולת קופר פלאג, וספרה הפסד רביעי ברציפות",
+    "bullets": [
+      "הרוקטס, למרות שהיו בסגל מלא, פתחו את השנה עם הפסד רביעי ברציפות.",
+      "לברון ג'יימס סיפק עוד טריפל דאבל בניצחון פילדלפיה על מילווקי.",
+      "סן אנטוניו ציינה ניצחון שמיני ברציפות, בוסטון האריכה את הרצף שלה ל-15"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T04:47:11.000Z",
+    "sources": [
+      {
+        "publisher": "Haaretz",
+        "url": "https://www.haaretz.co.il/sport/nba/2027-01-02/ty-article/000001a2-d47d-d295-a7ef-defd1d000000",
+        "tier": 1,
+        "publishedAt": "2027-01-02T04:47:11.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://img.haarets.co.il/bs/000001a2-d4b8-d607-a7ff-febd31830000/b6/a2/ba58a9cc49df94e0e37c1a97bae3/634470.jpg?width=108&height=81"
+  },
+  {
+    "id": "c_068d2f13ea",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "הדרך לעסקה נפתחה? שאלת חיסולו של המנהיג העליון",
+    "bullets": [
+      "הלילה זה התחיל במשהד.",
+      "לפי גורמי ביטחון, המודיעין הישראלי המתין לרגע מדויק, שבו כמה שיותר בכירים יימצאו באותו מקום, כדי שמכה אחת תפגע בכמה שיותר בכירים בצמרת.",
+      "כשהרגע הגיע והתקבל האישור מראש אמ\"ן, האלוף שלומי בינדר, מטוסי חיל האוויר ביצעו את תקיפות הפתיחה בסדרת פצצות."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T04:44:20.000Z",
+    "sources": [
+      {
+        "publisher": "Walla",
+        "url": "https://www.walla.co.il/news/israel/383969072",
+        "tier": 1,
+        "publishedAt": "2027-01-02T04:44:20.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://img.wcdn.co.il/4/0/8/3/4083788-46.jpg"
+  },
+  {
+    "id": "c_6b6ab06e51",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "טראמפ חשף חומרי מודיעין: אלה ההצדקות שלו לחידוש המלחמה",
+    "bullets": [
+      "הבית הלבן הסיר את הסיווג ממסמכים מודיעיניים שנועדו להצדיק את חידוש התקיפות באיראן, ולפיהם המשטר הרחיב בשנתיים האחרונות את פעילות הטרור שלו נגד יעדים אמריקניים ויהודיים ברחבי העולם.",
+      "עוד במסמכים: הדמיות של השלכות מתקפה כימית וביולוגית בת״א – אם כי אין עדות לתוכנית מבצעית"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T04:33:38.000Z",
     "sources": [
       {
         "publisher": "Ynet",
-        "url": "https://www.ynet.co.il/news/article/r13ivdhg7l",
+        "url": "https://www.ynet.co.il/news/article/s1pwzlug7e",
         "tier": 1,
-        "publishedAt": "2027-01-01T19:26:10.000Z"
+        "publishedAt": "2027-01-02T04:33:38.000Z"
       }
     ],
     "disagreement": null,
@@ -33,7 +131,7 @@
     "imageUrl": null
   },
   {
-    "id": "c_ce182a22ea",
+    "id": "c_75221390c6",
     "kind": "news",
     "language": "he",
     "topicTags": [
@@ -41,27 +139,1052 @@
       "world",
       "geopolitics"
     ],
-    "headline": "כך הושמדו 300 מיליון דולר: תיעוד דרמטי של הפגיעה במלחמה ב\"עיניים\" של ארה\"ב",
+    "headline": "הדמוקרטים בקונגרס מתכננים לעצור את המשך המלחמה \"בכל כלי חוקתי שברשותם\"",
     "bullets": [
-      "יותר מתשעה חודשים אחרי הפגיעה במטוס E-3 סנטרי בבסיס סעודי, פורסם תיעוד ראשון שממנו עולה כי כטב\"ם שאהד 136 איראני פגע ישירות במכ\"ם"
+      "חברי קונגרס מהמפלגה, שתחזיק החל מתחילת השבוע ברוב בבית הנבחרים ובסנאט, התחייבו להשתמש כבר בימים הקרובים בכלים שונים כדי להגביל את השימוש של טראמפ בכוח צבאי"
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
     "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T19:19:34.000Z",
+    "publishedAt": "2027-01-02T04:27:38.000Z",
+    "sources": [
+      {
+        "publisher": "Haaretz",
+        "url": "https://www.haaretz.co.il/news/world/america/2027-01-02/ty-article/.premium/000001a2-d489-d79d-a9ab-f6a975690000",
+        "tier": 1,
+        "publishedAt": "2027-01-02T04:27:38.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://img.haarets.co.il/bs/000001a2-d4a9-d304-a5e7-fdef1a9a0000/14/28/fd9ef5a2457aa42779ebbd3daf47/506334.jpg?width=108&height=81"
+  },
+  {
+    "id": "c_b812f9a75e",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "גם בביירות: תוכניות ההתקפה של צה״ל - והאזהרה לחיזבאללה",
+    "bullets": [
+      "צה״ל פעל בתקופה האחרונה לפגוע ביכולת ההתעצמות וההצטיידות של חיזבאללה ברקע ההכנות למבצע ״ברית אמת״.",
+      "באגף המבצעים מעריכים: היקף גיוס המילואים עומד על עשרות אלפי חיילים.",
+      "צה״ל מבחינתו מחויב להסכמים, אך במקביל מזהיר את חיזבאללה: אל תנסו אותנו - הקו הצהוב הוא נקודת המוצא"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T03:54:34.000Z",
     "sources": [
       {
         "publisher": "Ynet",
-        "url": "https://www.ynet.co.il/news/article/syaqydbm7x",
+        "url": "https://www.ynet.co.il/news/article/syuwxjlmmg",
         "tier": 1,
-        "publishedAt": "2027-01-01T19:19:34.000Z"
+        "publishedAt": "2027-01-02T03:54:34.000Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
     "imageUrl": null
+  },
+  {
+    "id": "c_acaaf7c835",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "פורדו הותקף שוב: מה יש בתוך ההר, ולמה הוא לא נגמר",
+    "bullets": [
+      "בשעות הלילה אישר הארגון לאנרגיה אטומית של איראן שמתקן ההעשרה בפורדו הותקף במבצע \"ברית אמת\".",
+      "זה אישור נדיר, דווקא כי הוא מגיע מהצד המותקף עצמו.",
+      "הארגון מסר שאין סכנה של זיהום קרינה לתושבים שגרים ליד האתר."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T03:52:19.000Z",
+    "sources": [
+      {
+        "publisher": "Walla",
+        "url": "https://www.walla.co.il/news/israel/383969065",
+        "tier": 1,
+        "publishedAt": "2027-01-02T03:52:19.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://armageddon-media-proxy.walla.cloud/walla/destination/3915129/hls/1280x720/index.m3u8"
+  },
+  {
+    "id": "c_2d437d8cf3",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "ארה\"ב תקפה את האי פארסי, ששימש את משמרות המהפכה, באמצעות \"אם כל הפצצות\"",
+    "bullets": [
+      "זו הפעם הראשונה שוושינגטון משתמשת בפצצה GBU־43 לתקיפה באיראן.",
+      "עד כה נעשה בה שימוש רק במלחמה נגד דאעש באפגניסטן ב־2017.",
+      "פיקוד המרכז של צבא ארה\"ב מסר כי התקיפה כוונה לאי המשמש את משמרות המהפכה"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T03:28:06.000Z",
+    "sources": [
+      {
+        "publisher": "Haaretz",
+        "url": "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d452-de77-a7e7-f6f3b8670000",
+        "tier": 1,
+        "publishedAt": "2027-01-02T03:28:06.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://gif.haarets.co.il/bs/000001a2-d45e-dc56-a5ef-d77fc6040001/8e/aa/d3ef04c84d88bbdc9c0540d37c91/n3mqvc6mcrcf3muw-ezgif-com-video-to-gif-converter-1.gif?width=108&height=81"
+  },
+  {
+    "id": "c_62f10232b7",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "הבוט יעלים את הקוסם. מי יחזיר אותו?",
+    "bullets": [
+      "כבר בשנת 1997 \"ניבאתי\" שהקוסם הוא זן בסכנת הכחדה וכולם חייכו.",
+      "היום הבינה המלאכותית עושה ניסים בלחיצת כפתור ואני כבר לא מחייך"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T03:12:00.000Z",
+    "sources": [
+      {
+        "publisher": "Ynet",
+        "url": "https://www.ynet.co.il/news/article/by9dhtqf7e",
+        "tier": 1,
+        "publishedAt": "2027-01-02T03:12:00.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_2ad2d9fb91",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "איזנקוט: \"בשלה העת. צה\"ל וצבא ארה\"ב יילחמו שוב כתף אל כתף\"",
+    "bullets": [
+      "ראש הממשלה גדי איזנקוט פרסם הלילה את ההצהרה הראשונה שלו מאז פתיחת מבצע \"ברית אמת\".",
+      "לדבריו, ישראל וארצות הברית יצאו למבצע משותף, עצים וממוקד, שמטרתו פגיעה משמעותית ולאורך זמן ביכולות הגרעין והיכולות הצבאיות של איראן.",
+      "את המאמצים האלה, הסביר, המשטר האיראני האיץ מחדש בחודשים האחרונים."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T03:10:00.000Z",
+    "sources": [
+      {
+        "publisher": "Walla",
+        "url": "https://www.walla.co.il/news/israel/383969062",
+        "tier": 1,
+        "publishedAt": "2027-01-02T03:10:00.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://armageddon-media-proxy-maariv.walla.cloud/maariv/destination/4130353/hls/1280x720/index.m3u8"
+  },
+  {
+    "id": "c_bb81a2cf61",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "markets",
+      "israel",
+      "world"
+    ],
+    "headline": "ישראל וארה\"ב תקפו באיראן; עשרות טילים שוגרו לישראל",
+    "bullets": [
+      "ישראל וארה\"ב תקפו בטהראן, בבנדר עבאס, במשהד ובאזורים נוספים • רה\"מ איזנקוט: \"איראן האיצה מאמצים לנשק גרעיני.",
+      "הגיע הזמן לייצר מציאות חדשה במזרח התיכון\" • דיווח: בוצע ניסיון חיסול ממוקד של מנהיג איראן • דובר צה\"ל הודיע על שינוי במדיניות ההתגוננות: אין לקיים התקהלויות • כל העדכונים"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T02:33:00.000Z",
+    "sources": [
+      {
+        "publisher": "Globes",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001569957#utm_source=RSS",
+        "tier": 1,
+        "publishedAt": "2027-01-02T02:33:00.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_f50f1c8ec9",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "טראמפ רוצה להחזיר את איראן למו\"מ, וחמינאי היה המכשול",
+    "bullets": [
+      "ניתן להעריך שניסיון החיסול של חמינאי הבן הוטל על ישראל בגלל יכולות מיוחדות שפיתחה.",
+      "נשיא ארה\"ב רצה לתקוף לפני השבעת קונגרס לעומתי, שהיה ככל הנראה כובל את ידיו.",
+      "מבחינת ישראל, היה מוטב לצאת במועד מאוחר יותר - אבל היה צריך לנצל את חלון ההזדמנויות."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T02:28:40.000Z",
+    "sources": [
+      {
+        "publisher": "Ynet",
+        "url": "https://www.ynet.co.il/news/article/byhnjphgme",
+        "tier": 1,
+        "publishedAt": "2027-01-02T02:28:40.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_3f79fa63d5",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "markets",
+      "israel",
+      "world"
+    ],
+    "headline": "ארה\"ב תקפה את האתר האיראני המבוצר ביותר",
+    "bullets": [
+      "לפי דיווחים ארה\"ב תקפה את הר המכוש, מתחם תת־קרקעי מבוצר היטב שמשמש לפיתוח נשק גרעיני • מה החשיבות של הר המכוש, ומה יכולות התקיפה של ארה\"ב?",
+      "• גלובס עושה סדר"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T02:23:00.000Z",
+    "sources": [
+      {
+        "publisher": "Globes",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001569994#utm_source=RSS",
+        "tier": 1,
+        "publishedAt": "2027-01-02T02:23:00.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_b16e881a58",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "markets",
+      "israel",
+      "world"
+    ],
+    "headline": "עם כמות אדירה של חומר נפץ: ארה\"ב הטילה את אם כל הפצצות",
+    "bullets": [
+      "ארה\"ב תקפה את איראן עם החימוש הקונבציונלי העוצמתי ביותר שקיים • מה הייעוד של GBU-43 והאם היא מסוגלת לחדור לתוך עומק האדמה?",
+      "• גלובס עושה סדר"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T01:41:00.000Z",
+    "sources": [
+      {
+        "publisher": "Globes",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001569993#utm_source=RSS",
+        "tier": 1,
+        "publishedAt": "2027-01-02T01:41:00.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_fa9c693ead",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "בכירים בצה\"ל: יעדי המבצע באיראן – העמקת הפגיעה במשטר ובתוכנית הגרעין",
+    "bullets": [
+      "בצבא אישרו שמכת הפתיחה כוונה לצמרת המשטר האיראני.",
+      "טראמפ אישר: היעד שהותקף במשהד הוא מוג'תבא חמינאי, המנהיג העליון של איראן"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T01:36:23.000Z",
+    "sources": [
+      {
+        "publisher": "Haaretz",
+        "url": "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d3dc-d295-a7ef-dfdd512d0000",
+        "tier": 1,
+        "publishedAt": "2027-01-02T01:36:23.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://img.haarets.co.il/bs/000001a2-d46e-d295-a7ef-deef8c840000/12/76/10f825f54a50aa8061deaa4c36e3/634511.jpg?width=108&height=81"
+  },
+  {
+    "id": "c_91907be833",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "בעקבות התקיפה באיראן: התחנות התת-קרקעיות בקו האדום נפתחו כמקלטים",
+    "bullets": [
+      "בזמן שהמשק עובר למצב מיוחד והתחבורה הציבורית מושבתת ברובה, נפתחות התחנות התת-קרקעיות של הרכבת הקלה במרכז כמרחבים מוגנים לטובת הציבור, ומאפשרות לינת לילה מבלי לרוץ ולהתגונן מחדש בכל אזעקה.",
+      "התחנות שנפתחו: בתל אביב — אלנבי, יהודית, שאול המלך, ארלוזורוב.",
+      "ברמת גן — ביאליק, אבא הלל."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T01:24:18.000Z",
+    "sources": [
+      {
+        "publisher": "Walla",
+        "url": "https://www.walla.co.il/news/israel/383969047",
+        "tier": 1,
+        "publishedAt": "2027-01-02T01:24:18.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://armageddon-media-proxy.walla.cloud/walla/destination/4022341/hls/1266x720/index.m3u8"
+  },
+  {
+    "id": "c_1bfa0ad9c6",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "לראשונה באיראן: ארה\"ב השתמשה ב\"אם כל הפצצות\" על אי של משמרות המהפכה | תיעוד",
+    "bullets": [
+      "לפי בכיר אמריקני, מטוס C-130 הטיל את הפצצה הלא-גרעינית הגדולה ביותר בארסנל של ארה״ב - כמעט עשור אחרי שהוטלה על מנהרות דאעש באפגניסטן.",
+      "באוקטובר דווח על האפשרות לתקוף באמצעות MOAB מתקני גרעין.",
+      "אלו סימני השאלה באשר ליעילותה נגדם"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T01:12:54.000Z",
+    "sources": [
+      {
+        "publisher": "Ynet",
+        "url": "https://www.ynet.co.il/news/article/hkmo2abfml",
+        "tier": 1,
+        "publishedAt": "2027-01-02T01:12:54.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_b1dfe7b0a0",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "markets",
+      "israel",
+      "world"
+    ],
+    "headline": "כמה זמן לוקח לטיל מאיראן להגיע ואיזה מערך הגנה יש לישראל?",
+    "bullets": [
+      "ארה\"ב וישראל פתחו במתקפה משותפת באיראן, שבתגובה משגרת טילים ללא הפסקה לרחבי הארץ • טיל בליסטי מגיע לישראל בתוך כ-12 דקות, ומה ההבדל בינו לבין טיל שיוט?",
+      "• גלובס עושה סדר"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T01:11:00.000Z",
+    "sources": [
+      {
+        "publisher": "Globes",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001569992#utm_source=RSS",
+        "tier": 1,
+        "publishedAt": "2027-01-02T01:11:00.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_6ef4258c7b",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "אירועי הספורט שתוכננו להתקיים בשבת וביום ראשון בוטלו בעקבות המבצע באיראן",
+    "bullets": [
+      "משרד התרבות והספורט הודיע שאירועי הספורט שתוכננו להתקיים ברחבי הארץ משבת ועד יום ראשון בשעה 20:00 בערב בוטלו בעקבות המבצע באיראן - שהוביל לשינוי בהנחיות פיקוד העורף"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T01:09:07.000Z",
+    "sources": [
+      {
+        "publisher": "Haaretz",
+        "url": "https://www.haaretz.co.il/sport/magazine/sport/2027-01-02/ty-article/000001a2-d3d7-d295-a7ef-dfdf9e890000",
+        "tier": 1,
+        "publishedAt": "2027-01-02T01:09:07.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://img.haarets.co.il/bs/000001a2-d3dd-dc56-a5ef-d7fd29f50001/f1/98/1f79bbd747aba478c66036987b4a/403994.jpg?width=108&height=81"
+  },
+  {
+    "id": "c_9eb7a5bca0",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "אין לימודים, עבודה רק במקומות חיוניים: אלו הנחיות פיקוד העורף",
+    "bullets": [
+      "עם תחילת מבצע \"ברית אמת\" הודיע פיקוד העורף על הגבלות בכל הארץ, בין היתר ללא קיום פעילות חינוכית וחברתית וללא התקהלויות.",
+      "אלו ההנחיות המעודכנות"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T01:06:16.000Z",
+    "sources": [
+      {
+        "publisher": "Ynet",
+        "url": "https://www.ynet.co.il/news/article/ah3t7kdna",
+        "tier": 1,
+        "publishedAt": "2027-01-02T01:06:16.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_661dea72ce",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "פיקוד העורף: המשק יפעל במתכונת חירום; המרחב האווירי של ישראל נסגר",
+    "bullets": [
+      "פיקוד העורף הודיע כי מצב החירום יימשך עד יום ראשון בערב.",
+      "גם מערכת הבריאות עברה למתכונת חירום.",
+      "המל\"ל הוציא אזהרת מסע למדינות הסמוכות לאיראן והזהיר ממתקפות רחפנים וכטב\"מים נגד ישראלים ויהודים השוהים בהן"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T01:05:55.000Z",
+    "sources": [
+      {
+        "publisher": "Haaretz",
+        "url": "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d3e3-de77-a7e7-f3f37aec0000",
+        "tier": 1,
+        "publishedAt": "2027-01-02T01:05:55.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://img.haarets.co.il/bs/000001a2-d3ed-d304-a5e7-fbef492e0000/85/11/dcbeab1f46d7b842d7927b0f9499/633798.jpg?width=108&height=81"
+  },
+  {
+    "id": "c_83d0c5ac24",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "בעקבות התקיפה באיראן: נתב\"ג נסגר לטיסות אזרחיות",
+    "bullets": [
+      "כמו במבצעים הקודמים באיראן, ישראל הודיעה הלילה על סגירת המרחב האווירי שלה ועל הפסקת הטיסות המסחריות לחו\"ל בעקבות המתקפה האמריקנית ישראלית באיראן.",
+      "המשמעות: ביטול טיסותיהם חזרה של עשרות אלפי ישראלים השוהים כעת בחו\"ל, וביטול המראות של אחרים.",
+      "לפי הודעת שרת התחבורה, קרן טרנר, לא תתאפשרנה טיסות נוסעים מ/אל מדינת ישראל, למעט הוצאת צוותי אוויר זרים השוהים שהיית לילה, וכן הוצאת מטוסים ללא נוסעים אל מחוץ למדינת ישראל."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 22,
+    "publishedAt": "2027-01-02T01:01:47.000Z",
+    "sources": [
+      {
+        "publisher": "Walla",
+        "url": "https://www.walla.co.il/news/israel/383969042",
+        "tier": 1,
+        "publishedAt": "2027-01-02T01:01:47.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://media-proxy-walla.walla.cloud/2026/11/2/videos/1794127468_1292x720/index.m3u8"
+  },
+  {
+    "id": "c_5e0e9b7759",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "הדמוקרטים מאיימים לכפות על טראמפ את סיום המבצע: \"כבר בשבוע הבא\"",
+    "bullets": [
+      "יומיים לפני שיקבלו לידיהם את השליטה בשני בתי הקונגרס, הודיעו הדמוקרטים כי יקדמו חקיקה מחייבת להפסקת הלחימה.",
+      "שומר שוחח עם רוביו והאשים את טראמפ בגרירת ארה\"ב למלחמה מתוך יהירות, ראש סגל הבית הלבן תקף: \"הדמוקרטים רוצים לכפות עלינו כניעה לאיסלאמיסטים\".",
+      "חבר קונגרס הודיע שיבקש פתיחה בהליך הדחה"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T00:49:20.000Z",
+    "sources": [
+      {
+        "publisher": "Ynet",
+        "url": "https://www.ynet.co.il/news/article/hysehtrgxe",
+        "tier": 1,
+        "publishedAt": "2027-01-02T00:49:20.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_3cda64fa76",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "ישראל ניסתה לחסל את מוג'תבא חמינאי; בתי הבכירים שהותקפו - ואלה שאושר מותם",
+    "bullets": [
+      "בתקשורת האמריקנית דיווחו כי הותקף הבונקר של חמינאי בעיר משהד וכי מפקד משמרות המהפכה שהה לצדו.",
+      "״פוקס ניוז״: אלה היו מטוסי קרב ישראליים.",
+      "לפי \"ניו יורק טיימס\", גם יו\"ר הפרלמנט וסגן הנשיא של איראן היו על הכוונת."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T00:37:28.000Z",
+    "sources": [
+      {
+        "publisher": "Ynet",
+        "url": "https://www.ynet.co.il/news/article/rjblrtrfme",
+        "tier": 1,
+        "publishedAt": "2027-01-02T00:37:28.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_6c6475015e",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "markets",
+      "israel",
+      "world"
+    ],
+    "headline": "יש סיכוי לישון הלילה? כמה אזעקות נשמעו ביום הפתיחה של שתי המלחמות הקודמות מול איראן",
+    "bullets": [
+      "ביום הראשון של מבצע \"שאגת הארי\" הופעלה ברחבי ישראל בממוצע ארצי אזעקה מקומית מדי 6.6 שניות, לעומת אחת ל־47 שניות ביום הפתיחה של מבצע \"עם כלביא\" • אלא שמספר הטילים ששוגרו בפועל מגלה מציאות אחרת, מה מסביר את הפער?"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T00:36:00.000Z",
+    "sources": [
+      {
+        "publisher": "Globes",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001569991#utm_source=RSS",
+        "tier": 1,
+        "publishedAt": "2027-01-02T00:36:00.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_97726fbde5",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "איזנקוט בהצהרה ראשונה: \"הגיע הזמן לייצר מציאות חדשה במזרח התיכון\"",
+    "bullets": [
+      "רה\"מ אמר בהצהרה מצולמת אחרי פתיחת מבצע \"ברית אמת\" כי המטרות הן פגיעה ביכולות הצבאיות והגרעיניות של המשטר האיראני.",
+      "\"הוא האיץ את המאמצים בחודשים האחרונים\", קבע.",
+      "זה המסר לחיזבאללה, חמאס והחות'ים"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T00:23:16.000Z",
+    "sources": [
+      {
+        "publisher": "Ynet",
+        "url": "https://www.ynet.co.il/news/article/r1uwfthfqx",
+        "tier": 1,
+        "publishedAt": "2027-01-02T00:23:16.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_2d97922029",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "markets",
+      "israel",
+      "world"
+    ],
+    "headline": "המבחן של המבצע: הגשמת יעדים רלוונטים לישראל",
+    "bullets": [
+      "טראמפ בנקודה בקדנציה שהוא חושב על היום שאחרי, המורשת.",
+      "ו\"לגאסי\" זו סוגיה מהותית בתרבות האמריקאית • בהיעדר הקרסת משטר האייתוללות, לטראמפ יהיה קשה להצדיק את הפעולות באיראן"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T00:13:00.000Z",
+    "sources": [
+      {
+        "publisher": "Globes",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001569990#utm_source=RSS",
+        "tier": 1,
+        "publishedAt": "2027-01-02T00:13:00.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_ed9c375348",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "המבצע סוכם בפגישה במאר-א-לאגו; היעדים: מטרות גרעין ופרויקט הנשק הכימי",
+    "bullets": [
+      "במבצע \"ברית אמת\" תוקפות ישראל וארה\"ב מטרות גרעין ויעדים צבאיים שלא הותקפו בעבר, בהם גם כאלה הקשורים לפרויקט הכימי האיראני.",
+      "המבצע בנוי בשלבים, ובצה\"ל מבהירים כי \"הכול על השולחן\".",
+      "חיסול רמטכ\"ל חיזבאללה היה חלק מההכנות, ובצה\"ל ערוכים להתמשכות המערכה ולהתרחבותה לזירות נוספות"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-02T00:06:31.000Z",
+    "sources": [
+      {
+        "publisher": "Ynet",
+        "url": "https://www.ynet.co.il/news/article/sy8so3bz7g",
+        "tier": 1,
+        "publishedAt": "2027-01-02T00:06:31.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_6a0b2b8602",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "markets",
+      "israel",
+      "world"
+    ],
+    "headline": "המרחב האווירי של ישראל נסגר; ארקיע ביטלה טיסות עד מחר בערב",
+    "bullets": [
+      "בשלב זה לא יתאפשרו המראות ונחיתות של טיסות נוסעים מישראל ואליה, וטרם נקבע מועד לחידוש הפעילות • ארקיע ביטלה את כל הטיסות עד מחר ב-21:00"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-01T23:54:00.000Z",
+    "sources": [
+      {
+        "publisher": "Globes",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001569988#utm_source=RSS",
+        "tier": 1,
+        "publishedAt": "2027-01-01T23:54:00.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_af26de8924",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "markets",
+      "israel",
+      "world"
+    ],
+    "headline": "המהמר המסתורי שחזה את התקיפות באיראן חזר לפעילות בפולימרקט - שעות לפני המתקפה",
+    "bullets": [
+      "אחרי כמעט שנה שלא פעל, חשבון אנונימי בפולימרקט רכש יותר מ-50 אלף מניות שעות לפני המתקפה, והימר שהפסקת האש תקרוס בסוף השבוע • בעבר הוא הוכיח דיוק בתקיפות דומות נגד משטר האיתוללות"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-01T23:50:00.000Z",
+    "sources": [
+      {
+        "publisher": "Globes",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001569989#utm_source=RSS",
+        "tier": 1,
+        "publishedAt": "2027-01-01T23:50:00.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_55875f9b07",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "markets",
+      "israel",
+      "world"
+    ],
+    "headline": "התזמון הפוליטי מאחורי ההחלטה של טראמפ לתקוף",
+    "bullets": [
+      "יממה לפני שהרפובליקאים מאבדים את השליטה בשני בתי הקונגרס, ארה״ב וישראל יצאו למתקפה נרחבת באיראן • כיצד התזמון הפוליטי משפיע על ההחלטה"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-01T23:39:00.000Z",
+    "sources": [
+      {
+        "publisher": "Globes",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001569987#utm_source=RSS",
+        "tier": 1,
+        "publishedAt": "2027-01-01T23:39:00.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_2a0c27f15c",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "markets",
+      "israel",
+      "world"
+    ],
+    "headline": "פיקוד העורף: מדיניות התגוננות מחמירה ברחבי הארץ עד יום א' ב-20:00",
+    "bullets": [
+      "במסגרת שינויי המדיניות של פקע\"ר, כלל אזורי הארץ יעברו מפעילות מלאה לפעילות הכרחית, ללא קיום פעילות חינוכית וחברתית, ללא התקהלויות וללא פעילות במקומות העבודה למעט משק חיוני • המרחב האווירי נסגר"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-01T23:33:00.000Z",
+    "sources": [
+      {
+        "publisher": "Globes",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001569986#utm_source=RSS",
+        "tier": 1,
+        "publishedAt": "2027-01-01T23:33:00.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_0503d9e7af",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "ישראל וארה\"ב פתחו בסבב לחימה מול איראן; אזעקות ברחבי הארץ",
+    "bullets": [],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-01T22:40:23.000Z",
+    "sources": [
+      {
+        "publisher": "Walla",
+        "url": "https://www.walla.co.il/news/israel/383969034",
+        "tier": 1,
+        "publishedAt": "2027-01-01T22:40:23.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://media-proxy-walla.walla.cloud/2027/1/1/videos/1798852939_1280x720/index.m3u8"
+  },
+  {
+    "id": "c_822c8c8482",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "חדשות היום, 2 בינואר",
+    "bullets": [],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-01T22:33:25.000Z",
+    "sources": [
+      {
+        "publisher": "Haaretz",
+        "url": "https://www.haaretz.co.il/news/dailynews/2027-01-02/ty-article-live/000001a2-d35f-d607-a7ff-fb5f9aaf0000",
+        "tier": 1,
+        "publishedAt": "2027-01-01T22:33:25.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://img.haarets.co.il/bs/0000018e-aaea-dc42-a3de-aafa2dbb0001/a1/c9/d9b5b0af47e8aed28ac1a9cb1ed5/htz-share.png?width=108&height=81"
+  },
+  {
+    "id": "c_f8aaa22536",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "וול סטריט ג'ורנל: ארה\"ב נערכת לאפשרות של סבב תקיפות נוסף בקובה",
+    "bullets": [
+      "מקורות אמריקאיים רשמיים מסרו לעיתון כי הפנטגון משנע ציוד צבאי לעמדות היערכות למקרה שהנשיא טראמפ יורה על סבב תקיפות שני.",
+      "חלק מהמקורות ציינו כי טראמפ מעוניין להותיר פתח לדיפלומטיה וטרם קיבל החלטה סופית"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-01T21:46:49.000Z",
+    "sources": [
+      {
+        "publisher": "Haaretz",
+        "url": "https://www.haaretz.co.il/news/world/america/2027-01-01/ty-article/000001a2-d327-d134-abb3-ff6f2b710000",
+        "tier": 1,
+        "publishedAt": "2027-01-01T21:46:49.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://img.haarets.co.il/bs/000001a2-d337-d607-a7ff-fb3f461e0000/50/f0/26b9558140d3a5c75e2511b44656/632785.jpg?width=108&height=81"
+  },
+  {
+    "id": "c_2462461c62",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "עשרות שיגורים לעבר ישראל; איראן: מתקן הגרעין בפורדו הותקף",
+    "bullets": [
+      "שם המבצע שבו פתחו ארה\"ב וישראל: \"ברית אמת\" ■ המתקפה הראשונית כוונה לבכירי המשטר והצבא, בהם מוג'תבא חמינאי ■ ארה\"ב תקפה עם \"אם כל הפצצות\" ■ טראמפ: אנחנו רחוקים מאוד מסיום, סביר שנתקוף את הר המכוש ■ איזנקוט: הציר הדיפלומטי עם טהראן הגיע למיצוי"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-01T21:19:38.000Z",
+    "sources": [
+      {
+        "publisher": "Haaretz",
+        "url": "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article-live/.premium/000001a2-d283-d295-a7ef-decb2e310000",
+        "tier": 1,
+        "publishedAt": "2027-01-01T21:19:38.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://img.haarets.co.il/bs/000001a2-d41c-d304-a5e7-fdff3f670000/9f/46/6c648cf34bbeb34ca16af60d96a0/634104-2.jpg?width=108&height=81"
+  },
+  {
+    "id": "c_fd2d74d86f",
+    "kind": "news",
+    "language": "he",
+    "topicTags": [
+      "israel",
+      "world",
+      "geopolitics"
+    ],
+    "headline": "החיים בריאד נעצרו לראשונה מאז מלחמת המפרץ. התושבים נחושים להמשיך בשגרה",
+    "bullets": [
+      "אף שסעודיה ידעה מלחמות, העימות עם החותים הוא הראשון שהגיע לבירה מ־1991.",
+      "כעת התושבים נעים בין חששות לבין רצון לחיות כרגיל.",
+      "\"אסור שילדים יראו את הוריהם מפחדים\", אומר אחד מהם."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-01T19:37:10.000Z",
+    "sources": [
+      {
+        "publisher": "Haaretz",
+        "url": "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article-magazine/.premium/000001a2-d27a-d304-a5e7-fbffa2db0000",
+        "tier": 1,
+        "publishedAt": "2027-01-01T19:37:10.000Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://img.haarets.co.il/bs/000001a2-d28f-de77-a7e7-f2bf89850000/df/d4/a4ce576a468f922f8117199ae1f8/458191.jpg?width=108&height=81"
   },
   {
     "id": "c_7fe8d4e13a",
@@ -97,1353 +1220,301 @@
     "imageUrl": "https://media-proxy-walla.walla.cloud/2027/1/1/videos/1798824377_1280x720/index.m3u8"
   },
   {
-    "id": "c_cbf25c3cae",
+    "id": "c_149c6c8aeb",
     "kind": "news",
-    "language": "he",
+    "language": "en",
     "topicTags": [
-      "markets",
-      "israel",
-      "world"
-    ],
-    "headline": "שינוי הרגולציה ושחיטה כשרה בחו\"ל: הרפורמה של האוצר להוזלת מחירי הבשר",
-    "bullets": [
-      "משרד האוצר מקדם בטיוטת חוק ההסדרים שינוי ברגולציה על יבוא בשר מחו\"ל בהתאם לתקנים האירופאיים ואמריקאיים • בנוסף תקודם שחיטה כשרה בחו\"ל במטרה להוזיל את עלויות המחיה • לפי הנתונים שפרסם האוצר, מחירי הבשר בישראל גבוהים ב־70% מהממוצע במדינות ה־OECD"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T19:16:00.000Z",
-    "sources": [
-      {
-        "publisher": "Globes",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001569985#utm_source=RSS",
-        "tier": 1,
-        "publishedAt": "2027-01-01T19:16:00.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": null
-  },
-  {
-    "id": "c_bb81a2cf61",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "markets",
-      "israel",
-      "world"
-    ],
-    "headline": "טראמפ שוחח עם רה\"מ, על רקע דיונים בארה\"ב לחידוש המלחמה",
-    "bullets": [
-      "הנשיא האמריקני מכנס היום את יועציו הבכירים לדיון נוסף לגבי אפשרויות פעולה באיראן • בטהרן טוענים כי יש אינדיקציות שארה\"ב תנקוט מהלך מוגבל, אך מבהירים כי תגובתם תהיה נרחבת • איחוד האמירויות במסר לטראמפ: \"הדיפלומטיה נותרה הדרך הטובה ביותר ליישוב המחלוקות\" • עדכונים שוטפים"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T19:04:00.000Z",
-    "sources": [
-      {
-        "publisher": "Globes",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001569957#utm_source=RSS",
-        "tier": 1,
-        "publishedAt": "2027-01-01T19:04:00.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": null
-  },
-  {
-    "id": "c_c9896c51ff",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "markets",
-      "israel",
-      "world"
-    ],
-    "headline": "מקומי, מיינסטרים והרבה זמרות: מה שמעו הישראלים ב-2026",
-    "bullets": [
-      "המוזיקה שצרכנו השנה נעה בין AI לאנושיות, ובין ישראל לעולם שמנגד: \"כבר אין בשורה אחת גדולה לכולם, כל אחד חווה איזה אלגוריתם פרטי\""
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T18:35:00.000Z",
-    "sources": [
-      {
-        "publisher": "Globes",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001569918#utm_source=RSS",
-        "tier": 1,
-        "publishedAt": "2027-01-01T18:35:00.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": null
-  },
-  {
-    "id": "c_130a3093f4",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
       "world",
       "geopolitics"
     ],
-    "headline": "הרצח והאונס של בת ה-12: \"האמא צרחה - 'חיה טרפה את הבת שלי!'\" | קשה לקריאה",
+    "headline": "California Supreme Court denies Gov. Newsom's request for death row commutations",
     "bullets": [
-      "טספברהן טספציון, שהגיע לישראל כפליט מאריתריאה, סירב לקבל את העובדה שפרודתו מסרבת להיות איתו.",
-      "הוא החליט לנקום בה בצורה הכי אכזרית ועלובה שיש - וב-2018 הוא אנס ורצח את בתה בת ה-12, סילבנה צגאיי.",
-      "\"היא הייתה ילדה מוארת ומיוחדת."
+      "The California Supreme Court has denied Gov. Gavin Newsom's request to commute hundreds of death sentences to life in prison without parole.",
+      "The California Supreme Court has denied Gov.",
+      "Gavin Newsom's request to commute hundreds of death sentences to life in prison without parole."
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
     "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T18:19:57.000Z",
+    "publishedAt": "2027-01-01T05:48:00Z",
     "sources": [
       {
-        "publisher": "Ynet",
-        "url": "https://www.ynet.co.il/news/article/rjvzedgfqe",
+        "publisher": "KCRA Sacramento",
+        "url": "https://www.kcra.com/article/california-supreme-court-denies-newsom-death-row-commutations/74825684",
         "tier": 1,
-        "publishedAt": "2027-01-01T18:19:57.000Z"
+        "publishedAt": "2027-01-01T05:48:00Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": null
+    "imageUrl": "https://kubrick.htvapps.com/htv-prod/images/817f62b4-0e46-4edd-a1a3-e0947ff02cbb.jpg?crop=1.00xw%3A0.846xh%3B0%2C0&resize=1200%3A*"
   },
   {
-    "id": "c_3d0beaeeec",
+    "id": "c_b7ec29cb2b",
     "kind": "news",
-    "language": "he",
+    "language": "en",
     "topicTags": [
-      "israel",
       "world",
       "geopolitics"
     ],
-    "headline": "טרגדיה בדרום אפריקה: שחקן מאמלודי סאנדאונס, שנפגע קשה באימון, מת בגיל 24",
+    "headline": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace",
     "bullets": [
-      "החלוץ הברזילאי ארתור סיילס מת לאחר שנפצע בראשו במהלך אימון של קבוצתו בקייפטאון לפני 11 ימים.",
-      "לאחר הפציעה הוא אושפז במצב קריטי ועבר מספר ניתוחים, אך היום נאלצו הרופאים לקבוע את מותו"
+      "Auckland in New Zealand became the first major city in the world to welcome 2027, setting the stage for New Year celebrations across the globe.",
+      "SYDNEY, Australia From Australia to Kenya to South Korea and beyond, crowds rang in 2027 with spectacular fireworks, the pealing of bells, plenty of merriment and hopes for a more peaceful year."
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
     "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T18:09:50.000Z",
+    "publishedAt": "2027-01-01T05:41:00Z",
     "sources": [
       {
-        "publisher": "Haaretz",
-        "url": "https://www.haaretz.co.il/sport/world-soccer/2027-01-01/ty-article/000001a2-d26a-d607-a7ff-fa7f16c60000",
+        "publisher": "WMTW Portland",
+        "url": "https://www.wmtw.com/article/first-nations-welcome-in-2027-as-world-celebrates-a-new-year/74822644",
         "tier": 1,
-        "publishedAt": "2027-01-01T18:09:50.000Z"
+        "publishedAt": "2027-01-01T05:41:00Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": "https://img.haarets.co.il/bs/000001a2-d26e-d607-a7ff-fa7f03f10000/26/63/70e1f88c471a952a4d9ac641c749/513153.jpg?width=108&height=81"
+    "imageUrl": "https://kubrick.htvapps.com/htv-prod/images/a7536689-f43e-4e53-a5f9-0e1185cfd4c1.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.0938xh&resize=1200%3A*"
   },
   {
-    "id": "c_7a6d80f840",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "markets",
-      "israel",
-      "world"
-    ],
-    "headline": "האם סוכן אישי יציל אותנו מדמנציה? הדור החדש של מחקרי אלצהיימר",
-    "bullets": [
-      "בזמן שמדענים מחפשים את התרופה האולטימטיבית לאלצהיימר, הולכים ומתרבים המחקרים שעוסקים בשאלה אם בכלל אפשר למנוע את המחלה, ואיך בדיוק • בשנה החולפת סימן ארגון הבריאות העולמי את הדיכאון והשינה כשני גורמים שהוא מתכוון לעקוב אחריהם, וכלים חדשים יכולים לדחוף קדימה מחקרי ענק בתחום • האם הם גם יקצרו את הזמן בדרך למסקנות?",
-      "החוקרים חלוקים"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T18:00:00.000Z",
-    "sources": [
-      {
-        "publisher": "Globes",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001569885#utm_source=RSS",
-        "tier": 1,
-        "publishedAt": "2027-01-01T18:00:00.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": null
-  },
-  {
-    "id": "c_8ba9aaf12e",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "סאות'המפטון ודניאל פרץ ניצחו את קרדיף 1:2",
-    "bullets": [
-      "השוער הישראלי השלים 90 דקות בין הקורות וסייע לקבוצתו לקטוע רצף של שני הפסדים בליגת המשנה באנגליה.",
-      "ראיין מאנינג כבש צמד למנצחת, שמדורגת במקום ה-10 בטבלה"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T17:57:41.000Z",
-    "sources": [
-      {
-        "publisher": "Haaretz",
-        "url": "https://www.haaretz.co.il/sport/world-soccer/2027-01-01/ty-article/000001a2-d25a-de77-a7e7-f2fbabb40000",
-        "tier": 1,
-        "publishedAt": "2027-01-01T17:57:41.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://img.haarets.co.il/bs/000001a2-d25f-d607-a7ff-fa5f7b310000/56/fb/eda06d284a42899375e31e130dfa/166027.jpg?width=108&height=81"
-  },
-  {
-    "id": "c_8fa6fe08f3",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "בלי \"איום מיידי\": מכתב המודיעין האמריקני לקונגרס על קובה - והמדינות שסייעו לה",
-    "bullets": [
-      "בניסיון להצדיק את התקיפה שהובילה לביקורת חריפה, העבירו סוכנויות המודיעין האמריקניות מכתב שלפיו קובה מפתחת כטב\"מים מ-2023, והאיצה את מאמציה בשנה האחרונה.",
-      "הם נעזרו בסין וברוסיה, שהעבירו רכיבי כטב\"מים גם לניקרגואה, אבל מהמכתב לא עולה שקובה היוותה \"איום מיידי\" על ארה\"ב"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T17:54:44.000Z",
-    "sources": [
-      {
-        "publisher": "Ynet",
-        "url": "https://www.ynet.co.il/news/article/rjh5y8hg7x",
-        "tier": 1,
-        "publishedAt": "2027-01-01T17:54:44.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": null
-  },
-  {
-    "id": "c_c42da08ffb",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "רוחות מלחמה: איזנקוט וטראמפ שוחחו; גורם ביטחוני: \"לא נוכל לתקוף לבד\"",
-    "bullets": [
-      "ראש הממשלה גדי איזנקוט ונשיא ארצות הברית דונלד טראמפ שוחחו אמש בנושא איראן - כך אישרו היום (שישי) מקורות אמריקניים לוואלה.",
-      "זאת, לאחר שטראמפ הכחיש אתמול כי התקיימה שיחה בינו לבין איזנקוט.",
-      "בתוך כך, הנשיא האמריקני צפוי לכנס שוב את הקבינט עם בכירי יועציו בסוגיה האיראנית."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T17:45:08.000Z",
-    "sources": [
-      {
-        "publisher": "Walla",
-        "url": "https://www.walla.co.il/news/israel/383969030",
-        "tier": 1,
-        "publishedAt": "2027-01-01T17:45:08.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://media-proxy-walla.walla.cloud/2026/12/4/videos/1798004990_1280x720/index.m3u8"
-  },
-  {
-    "id": "c_6c5395bdd6",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "בכיר ביטחוני: אין לנו שום שיקול דעת לגבי יציאה למלחמה; דיפלומטים בריטים פונו מאיראן",
-    "bullets": [
-      "כוננות שיא בישראל: טראמפ שוחח עם איזנקוט, ויכנס שוב את יועציו.",
-      "גורם ביטחוני בכיר: \"נראה שהוא טרם החליט.",
-      "אם האמריקנים יתקפו, נצטרך לפעול בהתאם."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T17:36:00.000Z",
-    "sources": [
-      {
-        "publisher": "Ynet",
-        "url": "https://www.ynet.co.il/news/article/ry3gmdbzxe",
-        "tier": 1,
-        "publishedAt": "2027-01-01T17:36:00.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": null
-  },
-  {
-    "id": "c_575056bcea",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "צה\"ל: חוסלו יותר מ-5 מחבלים בעזה, בהם צלף שהשתתף בטבח 7 באוקטובר | תיעוד",
-    "bullets": [
-      "צה\"ל הודיע היום (שישי) כי חיסל יותר מחמישה מחבלים מארגוני הטרור חמאס והג'יהאד האסלאמי במסגרת תקיפות בכמה מוקדים ברצועת עזה.",
-      "בין המחוסלים אחמד חליל אחמד אבו סמרה, צלף בזרוע הצבאית של חמאס, שלפי הצבא השתתף בטבח 7 באוקטובר.",
-      "בין המחוסלים הנוספים: פאדי מוחמד דיב רזאינה, מפקד בזרוע הצבאית של הג'יהאד האסלאמי; זהדי נמר זהדי שמאלי, צלף נוח'בה בחמאס; אלפארוק טלאל עבד אלזקות, ראש חוליה בגדוד אל-בורייג' בזרוע הצבאית של חמאס; ומחמד בכר אסמאעיל שאהין, מחבל במערך ההנדסה של הארגון."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 26,
-    "publishedAt": "2027-01-01T17:28:29.000Z",
-    "sources": [
-      {
-        "publisher": "Walla",
-        "url": "https://www.walla.co.il/news/israel/383969026",
-        "tier": 1,
-        "publishedAt": "2027-01-01T17:28:29.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://media-proxy-walla.walla.cloud/2027/1/1/videos/1798824377_1280x720/index.m3u8"
-  },
-  {
-    "id": "c_6540b38e80",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "בכיר ביטחוני: לישראל אין שיקול דעת ביציאה למלחמה, ההחלטה כולה של טראמפ",
-    "bullets": [
-      "בריטניה הודיעה כי פינתה את הצוות הדיפלומטי שלה מאיראן בשל המצב הביטחוני, ובאקסיוס דווח כי איזנקוט וטראמפ שוחחו אמש.",
-      "לפי הדיווח, טראמפ צפוי לכנס היום פגישה נוספת בנושא"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T17:19:20.000Z",
-    "sources": [
-      {
-        "publisher": "Haaretz",
-        "url": "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-d243-dc56-a5ef-d7735e2c0000",
-        "tier": 1,
-        "publishedAt": "2027-01-01T17:19:20.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://img.haarets.co.il/bs/000001a2-d245-dc56-a5ef-d775ffb40001/66/38/b49aab434dfb8a9876bafedcfb49/335241-2.jpg?width=108&height=81"
-  },
-  {
-    "id": "c_2b46604a1b",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "הכי הרבה הרוגים בעזה מהקמת הממשלה - וגינוי מהמשותפת: \"טבח, אתם אחראים\"",
-    "bullets": [
-      "18 נהרגו היום ברצועה בשורת תקיפות, בין היתר של בניין דירות בשכונת תופאח.",
-      "בצה\"ל אמרו כי חוסלו 5 מחבלים.",
-      "המפלגה שחבריה נעדרו בהשבעה: \"מטילים על ממשלת איזנקוט את מלוא האחריות, דורשים להפסיק לאלתר את ההתקפות\""
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T17:09:29.000Z",
-    "sources": [
-      {
-        "publisher": "Ynet",
-        "url": "https://www.ynet.co.il/news/article/byptclbmmg",
-        "tier": 1,
-        "publishedAt": "2027-01-01T17:09:29.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": null
-  },
-  {
-    "id": "c_e00b695b55",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "markets",
-      "israel",
-      "world"
-    ],
-    "headline": "כבר לא מד\"ב: השנה שבה שלוש מדינות יפעילו מוניות מעופפות",
-    "bullets": [
-      "אחרי שנים של ניסויים, באביב הקרוב יושק בדובאי לראשונה בעולם שירות מוניות אוויריות מסחרי • גם בארה\"ב מתכוננים להטסת נוסעים בקרוב, ובסין עובדים במרץ על כלי אווירי אוטונומי • האם מדובר בפיצ'ר לעשירים בלבד ומה ההיתכנות בישראל?"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T17:00:00.000Z",
-    "sources": [
-      {
-        "publisher": "Globes",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001569572#utm_source=RSS",
-        "tier": 1,
-        "publishedAt": "2027-01-01T17:00:00.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": null
-  },
-  {
-    "id": "c_b92f1a9b0f",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "לפחות 20 הרוגים בתקיפות בעזה; צה\"ל טען: חוסלו 5 מחבלים",
-    "bullets": [
-      "צה\"ל הודיע הערב (שישי) כי חיסל יותר מחמישה מחבלים מחמאס ומהג'יהאד האסלאמי הפלסטיני בשורת תקיפות שבוצעו לאורך היום ברחבי רצועת עזה, בהם צלף שהשתתף בטבח 7 באוקטובר.",
-      "מנגד, מנכ\"ל משרד הבריאות בעזה דיווח על 17 הרוגים פלסטינים מאז שעות הבוקר, וסגן נשיא הרשות הפלסטינית, חוסיין א-שייח', האשים את ישראל בהפרת הסכם הפסקת האש וקרא לקהילה הבינלאומית להתערב."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T16:46:09.000Z",
-    "sources": [
-      {
-        "publisher": "Walla",
-        "url": "https://www.walla.co.il/news/israel/383969024",
-        "tier": 1,
-        "publishedAt": "2027-01-01T16:46:09.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://media-proxy-walla.walla.cloud/2027/1/1/videos/1798824377_1280x720/index.m3u8"
-  },
-  {
-    "id": "c_4217034aad",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "המתקפה של יפה בן דויד על שרת האוצר: \"אסון חינוכי וחברתי\"",
-    "bullets": [
-      "מזכ\"לית הסתדרות המורים כינתה את המהפכה בחינוך שנכללת בחוק ההסדרים שהגישה השרה לירן אבישר בן חורין כ\"הפרטת מערכת החינוך שתוביל להחרבתה\", ודרשה מאיזנקוט להתערב: \"תבהיר לפקידי האוצר ולשרה שהחינוך אינו למכירה\""
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T16:33:18.000Z",
-    "sources": [
-      {
-        "publisher": "Ynet",
-        "url": "https://www.ynet.co.il/news/article/hj2nz8smmx",
-        "tier": 1,
-        "publishedAt": "2027-01-01T16:33:18.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": null
-  },
-  {
-    "id": "c_b44e490abb",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "\"כל החלומות נזרקו לפח\": הבית הסודי בתל אביב שאליו ברחו יהודים, ערבים ופלסטינים",
-    "bullets": [
-      "נועה נמלטה כשמשפחתה גילתה שהיא טרנסית.",
-      "מאיה עזבה בית אלים וכעת מנסה לחלץ ממנו את אימה.",
-      "למועין ג'בור היו 400 שקלים כשהגיע למקלט בתום חודשים של טיפולי המרה, וכעבור 8 שנים הוא מדריך צעירים בדיוק במקום שבו היה."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T15:57:32.000Z",
-    "sources": [
-      {
-        "publisher": "Ynet",
-        "url": "https://www.ynet.co.il/news/article/sjie08ywml",
-        "tier": 1,
-        "publishedAt": "2027-01-01T15:57:32.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": null
-  },
-  {
-    "id": "c_99fdd16f96",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "אחרי חודש של היעדרות בשל פציעה, לאמין ימאל כשיר לדרבי מול אספניול",
-    "bullets": [
-      "הכוכב בן ה-19, שנעדר מהמגרשים בשבועות האחרונים בעקבות פציעה בשריר הירך האחורי, צפוי לעמוד לרשות האנזי פליק לקראת המפגש בשבת.",
-      "המאמן עדיין לא החליט אם יפתח בהרכב וכמה דקות יוכל לשחק"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T15:42:25.000Z",
-    "sources": [
-      {
-        "publisher": "Haaretz",
-        "url": "https://www.haaretz.co.il/sport/world-soccer/2027-01-01/ty-article/000001a2-d1e4-d607-a7ff-fbfdf98a0000",
-        "tier": 1,
-        "publishedAt": "2027-01-01T15:42:25.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://img.haarets.co.il/bs/000001a2-d1e8-d607-a7ff-fbfd0ada0000/9f/b8/00f875934fcba811f28cd1b0e4f9/368514.jpg?width=108&height=81"
-  },
-  {
-    "id": "c_94f07bab07",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "למה דווקא עכשיו? חלון ההזדמנויות לתקיפה - והפעמים הרבות שטראמפ התחרט",
-    "bullets": [
-      "בעוד יומיים ישתלטו הדמוקרטים על שני בתי הקונגרס, אחרי שהבטיחו לבוחריהם להביא לסיום המלחמה באיראן.",
-      "הניסיון הראשון לשלול את מימון התקיפות נחסם, אבל מאזן הכוחות בוושינגטון עומד להשתנות - כשבידיו של טראמפ תישאר זכות הווטו.",
-      "וגם: הפעמים שבהן ביטל תקיפות, באחת מהן 10 דקות בלבד לפני הביצוע"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T15:28:37.000Z",
-    "sources": [
-      {
-        "publisher": "Ynet",
-        "url": "https://www.ynet.co.il/news/article/bj677jbgxe",
-        "tier": 1,
-        "publishedAt": "2027-01-01T15:28:37.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": null
-  },
-  {
-    "id": "c_c65c632e15",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "\"אסון חינוכי וחברתי\": מזכ\"לית הסתדרות המורים נגד שרת האוצר - והקריאה לאיזנקוט",
-    "bullets": [
-      "מזכ\"לית הסתדרות המורים, יפה בן דויד, תקפה היום (שישי) את שרת האוצר לירן אבישר בן חורין בעקבות התוכנית לשינוי מבנה מערכת החינוך, במסגרת טיוטת חוק ההסדרים.",
-      "בן דויד הזהירה מפני הפרטת החינוך הציבורי והעמקת הפערים החברתיים, העניקה גיבוי לשרת החינוך עדי אלטשולר וקראה לראש הממשלה גדי איזנקוט להתערב."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T15:26:56.000Z",
-    "sources": [
-      {
-        "publisher": "Walla",
-        "url": "https://www.walla.co.il/news/israel/383969019",
-        "tier": 1,
-        "publishedAt": "2027-01-01T15:26:56.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126746/hls/1280x720/index.m3u8"
-  },
-  {
-    "id": "c_ce11aa12cb",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "מתי הגשם יחזור - ואיתו קור עז | התחזית המלאה והשיאים של 2026",
-    "bullets": [
-      "אחרי דצמבר גשום במיוחד: בימים הקרובים לא צפוי גשם, אבל ברביעי יחל השינוי - ולמחרת הגשמים יתחזקו ויהיה קר מאוד.",
-      "ואיפה היה הכי חם בשנה שעברה?"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T15:10:55.000Z",
-    "sources": [
-      {
-        "publisher": "Ynet",
-        "url": "https://www.ynet.co.il/news/article/bj2yonbgme",
-        "tier": 1,
-        "publishedAt": "2027-01-01T15:10:55.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": null
-  },
-  {
-    "id": "c_36c5ceaee3",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "markets",
-      "israel",
-      "world"
-    ],
-    "headline": "יורשי דירות יחוייבו במכירתן או בתשלום מס שבח",
-    "bullets": [
-      "עד היום, יורשים היו פטורים ממס שבח במקרה שקיבלו את הדירה היחידה אותה החזיק המוריש, בעוד משקיעים היו מחוייבים במס שבח • טיוטת חוק ההסדרים החדש שפורסמה היום מציאה לשנות את המצב ולחייב יורשים במס שבח גם כן"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T15:06:00.000Z",
-    "sources": [
-      {
-        "publisher": "Globes",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001569982#utm_source=RSS",
-        "tier": 1,
-        "publishedAt": "2027-01-01T15:06:00.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": null
-  },
-  {
-    "id": "c_2d70ad7bb3",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "יאיר נתניהו נגד איזנקוט: \"ממשלת קפלן פלסטין תהפוך את ישראל לדיקטטורה\"",
-    "bullets": [
-      "יאיר נתניהו, בנו של ראש האופוזיציה בנימין נתניהו, תקף היום (שישי) בחריפות את הממשלה וטען כי תחת הנהגתה תהפוך ישראל לדיקטטורה שתרדוף את אזרחיה המזוהים עם הימין.",
-      "נתניהו השווה את המציאות בישראל למצבה של יהדות אירופה ערב השואה וקרא לקיים הפגנות המוניות מדי שבוע עד להפלת הממשלה."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T14:41:52.000Z",
-    "sources": [
-      {
-        "publisher": "Walla",
-        "url": "https://www.walla.co.il/news/israel/383969018",
-        "tier": 1,
-        "publishedAt": "2027-01-01T14:41:52.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://media-proxy-walla.walla.cloud/2026/12/5/videos/1798649192_1278x720/index.m3u8"
-  },
-  {
-    "id": "c_a4d0de7b60",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "המשטרה דוחה את הפרסומים: השרה שירה שפירא לא הותקפה ברמלה",
-    "bullets": [
-      "המשטרה הכחישה היום (שישי) את הפרסומים שלפיהם שרת המורשת והחוסן הלאומי שירה שפירא הותקפה אמש במהלך ביקורה ברמלה.",
-      "לפי המשטרה, האח השכול יעקב מצלוואי, שנעצר במהלך הביקור, חשוד בתקיפת עובד עירייה ולא בתקיפת השרה.",
-      "מהמשטרה נמסר כי מצלוואי, תושב העיר בשנות ה-60 לחייו, הפריע למהלך התקין של ישיבה שהתקיימה במוזיאון רמלה בהשתתפות השרה, ראש העיר ונציגי העירייה."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T14:21:07.000Z",
-    "sources": [
-      {
-        "publisher": "Walla",
-        "url": "https://www.walla.co.il/news/israel/383969017",
-        "tier": 1,
-        "publishedAt": "2027-01-01T14:21:07.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://armageddon-media-proxy-maariv.walla.cloud/maariv/destination/4130191/hls/400x720/index.m3u8"
-  },
-  {
-    "id": "c_ab9a64648a",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "markets",
-      "israel",
-      "world"
-    ],
-    "headline": "19 במרץ 2027: יום הדין האמיתי של טראמפ. תרשמו",
-    "bullets": [
-      "אחרי שנתיים שבהן נהנה מרוב רפובליקני בקונגרס, נשיא ארה\"ב ייאלץ להתמודד עם שליטה דמוקרטית בשני הבתים • כדי למנוע השבתות ממשל, להעלות את תקרת החוב ולקדם הפחתות מס הוא יזדקק לתמיכת יריביו הפוליטיים • 2027 תהיה שנת מבחן לכוחו"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T14:00:00.000Z",
-    "sources": [
-      {
-        "publisher": "Globes",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001569546#utm_source=RSS",
-        "tier": 1,
-        "publishedAt": "2027-01-01T14:00:00.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": null
-  },
-  {
-    "id": "c_334d06bb64",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "markets",
-      "israel",
-      "world"
-    ],
-    "headline": "מחזיקים מזומן בכספת? באוצר מבקשים להגביל את הסכום",
-    "bullets": [
-      "הצעד נעשה כחלק מהמאבק של המדינה בהון השחור • באוצר מעריכים כי שורת הצעדים שנכללים בנושא בחוק ההסדרים הקרוב יגדילו את הכנסות המדינה ממסים בכ-430 מיליון שקל ב-2027, ובכ-600 מיליון שקל בשנה החל מ-2030 • אילו עוד מקומות מסמן האוצר?"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T13:55:00.000Z",
-    "sources": [
-      {
-        "publisher": "Globes",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001569980#utm_source=RSS",
-        "tier": 1,
-        "publishedAt": "2027-01-01T13:55:00.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": null
-  },
-  {
-    "id": "c_8761a89e84",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "בגיל 85: הלך לעולמו הרב ברוך אבוחצירא, בנו של הבאבא סאלי",
-    "bullets": [
-      "האדמו\"ר רבי ברוך אבוחצירא, המכונה \"הבאבא ברוך\", בנו של המקובל רבי ישראל אבוחצירא, הידוע בכינוי \"הבאבא סאלי\", הלך היום (שישי) לעולמו בגיל 85.",
-      "מבית החולים סורוקה בבאר שבע נמסר כי הרב נפטר לאחר אשפוז ממושך במחלקה לטיפול נמרץ כללי.",
-      "\"אנו משתתפים בצערה הכבד של המשפחה והקהילה כולה\", נמסר מבית החולים."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T13:43:26.000Z",
-    "sources": [
-      {
-        "publisher": "Walla",
-        "url": "https://www.walla.co.il/news/israel/383969016",
-        "tier": 1,
-        "publishedAt": "2027-01-01T13:43:26.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://armageddon-media-proxy.walla.cloud/walla/destination/3775557/hls/1278x720/index.m3u8"
-  },
-  {
-    "id": "c_7399d78ba4",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "הרב ברוך אבוחצירא, \"הבאבא ברוך\", בנו וממשיך דרכו של הבאבא סאלי, מת בגיל 85",
-    "bullets": [
-      "הרב עמד במשך יותר מארבעה עשורים בראש חצרו של אביו בנתיבות.",
-      "קודם לכן כיהן כסגן ראש העיר אשקלון וריצה עונש מאסר בגין שוחד.",
-      "ברבות השנים נקשר שמו בהליכים משפטיים שנגעו לעשרות מיליונים שקיבל ממאמיניו"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T13:38:41.000Z",
-    "sources": [
-      {
-        "publisher": "Haaretz",
-        "url": "https://www.haaretz.co.il/news/education/2027-01-01/ty-article/000001a2-d172-d607-a7ff-fb7f10400000",
-        "tier": 1,
-        "publishedAt": "2027-01-01T13:38:41.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://img.haarets.co.il/bs/000001a2-d176-d295-a7ef-dfff29ba0001/7f/23/cc97335147d28647d99502e36cca/359632-jpg-iifxqqekmouhq3dhqa0a-oavb8yv6e2.jpg?width=108&height=81"
-  },
-  {
-    "id": "c_cbd9e0160d",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "markets",
-      "israel",
-      "world"
-    ],
-    "headline": "החוקים בפינוי בינוי משתנים - מהתמורות ועד לסרבנים",
-    "bullets": [
-      "טיוטת חוק ההסדרים שפורסמה היום כולל שורה של שינויים שמטרתם להאיץ פרויקטים בתחום ההתחדשות העירונית, על רקע הירידה בכדאיות הכלכלית של חלק מהתוכניות • בין ההצעות הבולטות: להחליף בתוכניות פינוי־בינוי את היטל ההשבחה בהיטל מכירה על דירות היזם בלבד, ולא על דירות בעלי הדירות הקיימים"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T12:18:00.000Z",
-    "sources": [
-      {
-        "publisher": "Globes",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001569968#utm_source=RSS",
-        "tier": 1,
-        "publishedAt": "2027-01-01T12:18:00.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": null
-  },
-  {
-    "id": "c_36537136c1",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "די עם סיכומי 2026. הגיע הזמן לסכם את 2027",
-    "bullets": [
-      "מכבי תל אביב תזכה באליפות כי היריבות שלה בינוניות, הפועל תל אביב תזכה באליפות בכדורסל כי בסוף דינו של כסף לנצח, וארסנל תזכה כי נרדמתי.",
-      "מקסימום נטעה"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T11:46:07.000Z",
-    "sources": [
-      {
-        "publisher": "Haaretz",
-        "url": "https://www.haaretz.co.il/sport/mitbonen/2027-01-01/ty-article-magazine/.highlight/000001a2-cd9f-dc56-a5ef-dfbf1dd60000",
-        "tier": 1,
-        "publishedAt": "2027-01-01T11:46:07.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://img.haarets.co.il/bs/000001a2-cdad-d295-a7ef-dfed63f30000/e6/11/d125032547e4b017d457068e85c6/322564.jpg?width=108&height=81"
-  },
-  {
-    "id": "c_5e6673efb8",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "markets",
-      "israel",
-      "world"
-    ],
-    "headline": "בלי החרגות: כל בעלי הדירות להשכרה יידרשו לדווח לרשות המסים",
-    "bullets": [
-      "במסגרת טיוטת חוק ההסדרים, מוצע לבטל את הפטור מחובת הדיווח ולחייב גם את בעלי הדירות להצהיר על הכנסותיהם משכר דירה • סעיף דומה נכלל בעבר כמה פעמים בטיוטת חוק ההסדרים, אולם מעולם לא אושר – בין היתר, בגלל החשש שיותר בעלי דירות ייאלצו לשלם מס על ההשכרה – ויגלגלו את המס על השוכרים"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T11:41:00.000Z",
-    "sources": [
-      {
-        "publisher": "Globes",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001569969#utm_source=RSS",
-        "tier": 1,
-        "publishedAt": "2027-01-01T11:41:00.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": null
-  },
-  {
-    "id": "c_64c71d54bf",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "למה היום אני יכולה להרשות לעצמי לחייך לגברים זרים ברחוב",
-    "bullets": [],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T11:18:38.000Z",
-    "sources": [
-      {
-        "publisher": "Haaretz",
-        "url": "https://www.haaretz.co.il/magazine/2027-01-01/ty-article/.highlight/000001a2-d0f3-d295-a7ef-defbc9710000",
-        "tier": 1,
-        "publishedAt": "2027-01-01T11:18:38.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://img.haarets.co.il/bs/000001a2-d0f5-de77-a7e7-f2f5b7400001/ec/82/df528bd1463fb33198a25ae77d4c/1-1-27-web.jpg?width=108&height=81"
-  },
-  {
-    "id": "c_676436fd14",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "2027 תביא איתה שינוי גדול בשוק ההעברות, והשחקנים ירוויחו יותר מתמיד",
-    "bullets": [
-      "חוק חדש של פיפ\"א, שייכנס לתוקף עם המעבר לשנה החדשה, קובע כי שחקן או שחקנית שמשתכרים מתחת לרף מסוים יקבלו נתח מדמי ההעברה שלהם בעת רכישה.",
-      "על הכוכבים הגדולים בליגות הגדולות זה לא ישפיע, אבל עבור רוב הענף מדובר בצעד משמעותי"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T10:04:00.000Z",
-    "sources": [
-      {
-        "publisher": "Haaretz",
-        "url": "https://www.haaretz.co.il/sport/world-soccer/2027-01-01/ty-article-magazine/.premium/000001a2-c30b-d347-a7a3-c78b5b600000",
-        "tier": 1,
-        "publishedAt": "2027-01-01T10:04:00.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://img.haarets.co.il/bs/000001a2-c332-da8c-a9e3-dbfe0a650000/10/75/d5efc71947cd9fa3ed744fc5f605/330963.jpg?width=108&height=81"
-  },
-  {
-    "id": "c_28f41390ff",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "חגיגות השנה החדשה: המונים קיבלו את 2027 בזיקוקים ובתקווה לשלום",
-    "bullets": [
-      "מקניה ועד דרום קוריאה וניו יורק, המונים ברחבי העולם ציינו את כניסתה של שנת 2027.",
-      "ניו זילנד ואוסטרליה פתחו את החגיגות עם המופע הגדול ביותר אי פעם שנערך בסידני, בקובה חגגו בצל תקיפת ארה\"ב"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T09:53:57.000Z",
-    "sources": [
-      {
-        "publisher": "Haaretz",
-        "url": "https://www.haaretz.co.il/news/world/2027-01-01/ty-article/000001a2-d07c-de77-a7e7-f2fd826c0000",
-        "tier": 1,
-        "publishedAt": "2027-01-01T09:53:57.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://img.haarets.co.il/bs/000001a2-d0a3-dc56-a5ef-d7b333a20000/3a/3d/627bd56241f8947426bf4f01b911/630414.jpg?width=108&height=81"
-  },
-  {
-    "id": "c_cacd2c65e0",
-    "kind": "news",
-    "language": "he",
-    "topicTags": [
-      "israel",
-      "world",
-      "geopolitics"
-    ],
-    "headline": "המדינה לבג\"ץ: המשטרה הצטיידה ברימוני הלם חדשים כדי לצמצם פציעות",
-    "bullets": [
-      "בתגובה לעתירה שדרשה להפסיק את השימוש ברימוני הלם בהפגנות, דחתה המשטרה טענות כי שינתה את מדיניותה: \"השוואה בין אירועי מחאה מבלי להביא בחשבון את היקף האלימות בהם רחוקה מלהוביל למסקנה על קיומה של אפליה\""
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2027-01-01T09:51:26.000Z",
-    "sources": [
-      {
-        "publisher": "Haaretz",
-        "url": "https://www.haaretz.co.il/news/politi/2027-01-01/ty-article/000001a2-d072-d304-a5e7-f9f7de790000",
-        "tier": 1,
-        "publishedAt": "2027-01-01T09:51:26.000Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://img.haarets.co.il/bs/000001a2-d075-d295-a7ef-defd5e110000/21/dd/8a2ca2524687a3450781a47f2326/592568-2.jpg?width=108&height=81"
-  },
-  {
-    "id": "c_f96e0083b6",
+    "id": "c_3916d758ad",
     "kind": "news",
     "language": "en",
     "topicTags": [
       "ai",
       "tech"
     ],
-    "headline": "hi-vibes-compliance-mcp added to PyPI",
+    "headline": "AI and chip demand seen continuing to support Japanese economy in 2027",
     "bullets": [
-      "Read-only MCP server for AI-hiring scope checks, U. S. citation format checks, and the Hi Vibes LLC service catalog.",
-      "Connect in 10 seconds Point your MCP client at the hosted Streamable HTTP endpoint.",
-      "No install and no API keys."
+      "Japan’s economy is expected to continue its moderate recovery in 2027, thanks to robust global demand for artificial intelligence and semiconductors, but it remains to be seen whether a planned tax cut can boost inflation-hurt private consumption. In 2026, su",
+      "Japans economy is expected to continue its moderate recovery in 2027, thanks to robust global demand for artificial intelligence and semiconductors, but it remains to be seen whether a planned tax cu"
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T19:37:17Z",
+    "estimatedSeconds": 24,
+    "publishedAt": "2027-01-01T05:32:08Z",
     "sources": [
       {
-        "publisher": "Pypi.org",
-        "url": "https://pypi.org/project/hi-vibes-compliance-mcp/",
+        "publisher": "Biztoc.com",
+        "url": "https://biztoc.com/x/6005625490802af5",
         "tier": 1,
-        "publishedAt": "2026-12-31T19:37:17Z"
+        "publishedAt": "2027-01-01T05:32:08Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": null
+    "imageUrl": "https://cdn.biztoc.com/6005625490802af5_s.webp"
   },
   {
-    "id": "c_1540da7798",
+    "id": "c_ac7d1ba7f4",
     "kind": "news",
     "language": "en",
     "topicTags": [
       "ai",
       "tech"
     ],
-    "headline": "Virginia becomes 5th state to declare emergency due to cyberattacks",
+    "headline": "2027 on TV: Brendan Coyle in The Murder of Mr Moonlight, Callum Turner in Neuromancer and eight other shows to catch",
     "bullets": [
-      "Virginia, Maryland, Kansas, Wyoming and Missouri previously declared states of emergency following cyberattacks.",
-      "Virginia became the fifth state this month to declare a state of emergency due to escalating cyberattacks fueled by artificial intelligence targeting government systems and essential services."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T19:36:55Z",
-    "sources": [
-      {
-        "publisher": "CBS News",
-        "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
-        "tier": 1,
-        "publishedAt": "2026-12-31T19:36:55Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/11/f57fdc32-3179-47ce-a5d2-9c09e273315a/thumbnail/1200x630/85f00bc63a5972771a928c9a9a682f09/cbsn-fusion-unemployment-sites-face-outages-in-more-than-a-dozen-states-in-feared-ai-cyberattack-thumbnail.jpg"
-  },
-  {
-    "id": "c_df30fafac5",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "ai",
-      "tech"
-    ],
-    "headline": "Virginia gov deploys National Guard, declares state of emergency over cyber threats",
-    "bullets": [
-      "Abigail Spanberger has activated Guard members currently on active duty in cyber security operations roles for the next 45 days.",
-      "WASHINGTON Virginia Gov.",
-      "Abigail Spanberger declared a state of emergency Thursday over “escalating” and “ongoing cyber attacks” targeting Old Dominion agencies — and called up the National Guard for"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T19:34:27Z",
-    "sources": [
-      {
-        "publisher": "New York Post",
-        "url": "https://nypost.com/2026/12/31/us-news/virginia-gov-deploys-national-guard-declares-state-of-emergency-over-cyber-threats/",
-        "tier": 1,
-        "publishedAt": "2026-12-31T19:34:27Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153392286.jpg?quality=75&strip=all&w=1200"
-  },
-  {
-    "id": "c_872e680bb3",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "ai",
-      "tech"
-    ],
-    "headline": "The Irish Times view on AI in 2027: time to regain control",
-    "bullets": [
-      "There is a cogent argument the technology is too powerful to remain in private ownership",
-      "There is, as the world enters 2027, a palpable sense of unease about what the year might bring.",
-      "The reasons are plentiful and obvious."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T19:30:00Z",
-    "sources": [
-      {
-        "publisher": "The Irish Times",
-        "url": "https://www.irishtimes.com/opinion/editorials/2026/12/31/the-irish-times-view-on-ai-in-2027-time-to-regain-control/",
-        "tier": 1,
-        "publishedAt": "2026-12-31T19:30:00Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://www.irishtimes.com/resizer/v2/AD7VLCQ7QV3VS6PL3LB44GSYLU.jpg?auth=fd7507e5b574f9af5235087a4824772c09bcbc812a86ef2b78a565d8bbb1eefc&smart=true&width=1600&height=900"
-  },
-  {
-    "id": "c_a1114fd95d",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "ai",
-      "tech"
-    ],
-    "headline": "Five Governors Outline Policy Blueprint for AI Safety",
-    "bullets": [
-      "Five governors are calling on governments to hold artificial intelligence developers liable for harm caused by their models, mandate independent safety testing and assert emergency authority to shut down dangerous systems. In a Dec. 30 op-ed in the Washington",
-      "Five governors are calling on governments to hold artificial intelligence developers liable for harm caused by their models, mandate independent safety testing and assert emergency authority to shut"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 22,
-    "publishedAt": "2026-12-31T19:27:21Z",
-    "sources": [
-      {
-        "publisher": "pymnts.com",
-        "url": "https://www.pymnts.com/news/artificial-intelligence/2026/five-governors-outline-policy-blueprint-for-ai-safety/",
-        "tier": 1,
-        "publishedAt": "2026-12-31T19:27:21Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://www.pymnts.com/wp-content/uploads/2026/12/governors-AI-safety-1.jpeg"
-  },
-  {
-    "id": "c_d9a55cbb65",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "ai",
-      "tech"
-    ],
-    "headline": "Virginia Joins States Declaring Cyber Emergency After Attacks",
-    "bullets": [
-      "Virginia is joining a growing list of states treating cyberattacks like natural disasters. Gov. Abigail Spanberger on Thursday declared a state of emergency, citing a surge in increasingly sophisticated hacking attempts against government systems and warning",
-      "Spanberger's order lets Virginia tap emergency funds, fast-track contracts, call in National Guard cyber units, and centralize threat response through the state's Cyber Center, per NBC."
+      "Jamie Dornan should build on a very good 2006 with The Twin, plus new series of The Studio, A Knight of the Seven Kingdoms, and The Last of Us",
+      "As Christmas cheer fades and New Year blues loom, its useful to remember that on television its always the season of goodwill.",
+      "Thats truer than ever in 2027, when the schedules promise everything fro"
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
     "estimatedSeconds": 21,
-    "publishedAt": "2026-12-31T19:22:00Z",
+    "publishedAt": "2027-01-01T05:26:00Z",
     "sources": [
       {
-        "publisher": "Newser",
-        "url": "https://www.newser.com/story/402564/virginia-joins-states-declaring-cyber-emergency-after-attacks.html",
+        "publisher": "The Irish Times",
+        "url": "https://www.irishtimes.com/culture/tv-radio/2027/01/01/2027-on-tv-brendan-coyle-in-the-murder-of-mr-moonlight-callum-turner-in-neuromancer-and-eight-other-shows-to-catch/",
         "tier": 1,
-        "publishedAt": "2026-12-31T19:22:00Z"
+        "publishedAt": "2027-01-01T05:26:00Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": "https://cdn.newser.com/image/1733643-17-20261231130143-virginia-joins-states-declaring-cyber-emergency-attacks.jpeg"
+    "imageUrl": "https://www.irishtimes.com/resizer/v2/6XKRILUKINDNHAGCWECD6S4PTQ.jpg?auth=f5d17db320b71b86d0e6d4f4f994faaeb7636c5a510e1518e1b45a68df1a861e&smart=true&width=1600&height=900"
   },
   {
-    "id": "c_63869a6e02",
+    "id": "c_62a35c1ab1",
     "kind": "news",
     "language": "en",
     "topicTags": [
       "ai",
       "tech"
     ],
-    "headline": "My best blog posts of 2026",
+    "headline": "How accurate is the Merlin bird sound ID?",
     "bullets": [
-      "In January I went to Amsterdam for Azim Afroozeh’s PhD defence. There, I debated with esteemed professors. Their view was that CPU progress was so stagnant that we may as well work with 15-year-old CPUs. The argument is that the cost of compute is effectively",
-      "31 December 2026 · 7 min In January I went to Amsterdam for Azim Afroozeh’s PhD defence.",
-      "There, I debated with esteemed professors."
+      "How Accurate is the Merlin Bird Sound ID? The Merlin Bird Sound ID app offers impressive accuracy in identifying bird songs, often exceeding 80% in optimal conditions, but its performance can be affected by factors like background noise, recording quality, an",
+      "The Merlin Bird Sound ID app offers impressive accuracy in identifying bird songs, often exceeding 80% in optimal conditions, but its performance can be affected by factors like background noise, rec"
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
-    "estimatedSeconds": 23,
-    "publishedAt": "2026-12-31T19:21:33Z",
+    "estimatedSeconds": 24,
+    "publishedAt": "2027-01-01T05:17:12Z",
     "sources": [
       {
-        "publisher": "Lemire.me",
-        "url": "https://lemire.me/blog/2026/12/31/my-best-blog-posts-of-2026/",
+        "publisher": "Lifesciencesworld.com",
+        "url": "https://www.lifesciencesworld.com/how-accurate-is-the-merlin-bird-sound-id/",
         "tier": 1,
-        "publishedAt": "2026-12-31T19:21:33Z"
+        "publishedAt": "2027-01-01T05:17:12Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": "https://lemire.me/blog/wp-content/uploads/2026/12/year-2026-cover-1024x538.jpg"
+    "imageUrl": null
   },
   {
-    "id": "c_c454fd0967",
+    "id": "c_6a59e27ffe",
     "kind": "news",
     "language": "en",
     "topicTags": [
       "ai",
       "tech"
     ],
-    "headline": "cotorch 0.2.0",
+    "headline": "Global celebrations usher in 2027 with firework displays",
     "bullets": [
-      "An experimental, early-stage machine learning framework built from first principles.",
+      "Festivities and celebrations have taken place across the world to usher in 2027, with firework displays in capital cities.",
+      "Festivities and celebrations have taken place across the world to usher in 2027.",
+      "New Year's Day dawned first on Kiritimati (Christmas Island) and neighbouring Pacific islands just west of the Intern"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-01T05:15:21Z",
+    "sources": [
+      {
+        "publisher": "RTE",
+        "url": "https://www.rte.ie/news/2027/0101/1604446-new-years-day/",
+        "tier": 1,
+        "publishedAt": "2027-01-01T05:15:21Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://www.rte.ie/images/0025965c-1600.jpg"
+  },
+  {
+    "id": "c_0dc7573816",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "ai",
+      "tech"
+    ],
+    "headline": "Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend”",
+    "bullets": [
+      "As the New Year’s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. During CNN’s New Year’s Eve Live broadcast on Thursday, the Emmy winner declared “that bitch is not our friend” as he and co-host Anderson Cooper p",
+      "As the New Year’s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence.",
+      "During CNN’s New Year’s Eve Live broadcast on Thursday, the Emmy winner declared “that"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 25,
+    "publishedAt": "2027-01-01T05:04:58Z",
+    "sources": [
+      {
+        "publisher": "Deadline",
+        "url": "https://deadline.com/2026/12/andy-cohen-slams-ai-cnn-new-years-eve-live-1237261189/",
+        "tier": 1,
+        "publishedAt": "2027-01-01T05:04:58Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/P118CD4V-e1798779875421.jpg"
+  },
+  {
+    "id": "c_0fd76a3862",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "world",
+      "geopolitics"
+    ],
+    "headline": "Thursday Night Football: Bengals clinch AFC North with 37-30 overtime win",
+    "bullets": [
+      "Ja'Marr Chase caught 12 passes for 185 yards and three TDs, and Joe Burrow threw for 410 yards and four TDs.",
+      "The Ravens did it again.",
+      "They blew another game they had won."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-01T04:53:05Z",
+    "sources": [
+      {
+        "publisher": "NBCSports.com",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-bengals-clinch-afc-north-with-37-30-overtime-win",
+        "tier": 1,
+        "publishedAt": "2027-01-01T04:53:05Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://nbcsports.brightspotcdn.com/dims4/default/56b8274/2147483647/strip/true/crop/5217x2935+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fc0%2F8d6a8e2342cab9dbe484dad4db8d%2F2312451123.jpg"
+  },
+  {
+    "id": "c_3f79e399a8",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "ai",
+      "tech"
+    ],
+    "headline": "fastplotlibdawn added to PyPI",
+    "bullets": [
+      "Next-gen fast plotting library running on WGPU using the Pygfx rendering engine. A fork of fastplotlib on Dawn.",
+      "fastplotlibdawn fastplotlibdawn is a fork of fastplotlib that runs on Dawn, Google's WebGPU implementation, through wgpudawn instead of wgpu-py.",
+      "All credit for the design and nearly all of the co"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-01T04:47:53Z",
+    "sources": [
+      {
+        "publisher": "Pypi.org",
+        "url": "https://pypi.org/project/fastplotlibdawn/",
+        "tier": 1,
+        "publishedAt": "2027-01-01T04:47:53Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_315b78fa1e",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "ai",
+      "tech"
+    ],
+    "headline": "plainml 1.2.1",
+    "bullets": [
+      "Machine learning in plain English: from a spreadsheet to a trained, explained, deployable model in one command.",
       "A required part of this site couldnt load.",
       "This may be due to a browser extension, network issues, or browser settings."
     ],
@@ -1451,13 +1522,13 @@
     "confidence": "confirmed",
     "risk": "standard",
     "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T19:21:23Z",
+    "publishedAt": "2027-01-01T04:45:01Z",
     "sources": [
       {
         "publisher": "Pypi.org",
-        "url": "https://pypi.org/project/cotorch/0.2.0/",
+        "url": "https://pypi.org/project/plainml/1.2.1/",
         "tier": 1,
-        "publishedAt": "2026-12-31T19:21:23Z"
+        "publishedAt": "2027-01-01T04:45:01Z"
       }
     ],
     "disagreement": null,
@@ -1466,194 +1537,1052 @@
     "imageUrl": null
   },
   {
-    "id": "c_2e9a34c258",
+    "id": "c_79f7c562c7",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "tech",
+      "ai"
+    ],
+    "headline": "PlayStation Plus Monthly Games lineup for January 2027 announced",
+    "bullets": [
+      "Sony Interactive Entertainment has announced the January 2027 Monthly Games lineup for PlayStation Plus Essential subscribers. All titles will be available from January 5."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-01T04:40:18Z",
+    "sources": [
+      {
+        "publisher": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/playstation-plus-monthly-games-lineup-for-january-2027-announced",
+        "tier": 1,
+        "publishedAt": "2027-01-01T04:40:18Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://www.gematsu.com/wp-content/uploads/2026/12/PS-Plus_12-30-26.jpg"
+  },
+  {
+    "id": "c_118c99423f",
     "kind": "news",
     "language": "en",
     "topicTags": [
       "ai",
       "tech"
     ],
-    "headline": "Nice work if you can get it — Samsung semiconductor employees receive a 100% bonus on their base salary for the second half-year in a row",
+    "headline": "I, Robot – part 10: The Avoidable Conflict (2012)",
     "bullets": [
-      "Samsung's semiconductor employees are receiving substantial bonuses from AI-driven profits, while smaller payouts elsewhere fuel dissatisfaction and workplace disagreements across divisions.",
-      "Samsung chip workers could receive bonuses equal to their base salaries.",
-      "AI demand continues driving substantial profits across Samsung's semiconductor operations."
+      "This story addresses the moment when the Machines take the reins of the world and mankind is rendered redundant. Within the lifetime of Gl",
+      "This story addresses the moment when the Machines take the reins of the world and mankind is rendered redundant.",
+      "Within the lifetime of Gloria Weston of the first story robots have gone from her pupp"
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
     "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T19:20:00Z",
+    "publishedAt": "2027-01-01T04:39:29Z",
     "sources": [
       {
-        "publisher": "TechRadar",
-        "url": "https://www.techradar.com/pro/nice-work-if-you-can-get-it-samsung-semiconductor-employees-receive-a-100-bonus-on-their-base-salary-for-the-second-half-year-in-a-row",
+        "publisher": "Blogspot.com",
+        "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
         "tier": 1,
-        "publishedAt": "2026-12-31T19:20:00Z"
+        "publishedAt": "2027-01-01T04:39:29Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": "https://cdn.mos.cms.futurecdn.net/9fhTGWBUia58Vmnd4GGXZB-800-80.jpg"
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghWboEiqr1lnV2qghzNnBUsNdO6cjW6WfnbgmZOzzHuFoYwn9ByCa2f9odYEXzL1ayqexg3XQmKZW00CHXn_JA3J_FLOstKoWEZXTFYRMNsyajxTIFl9DAyGlztHLkc011taY_k_vTELLA/w1200-h630-p-k-no-nu/irobot10.jpg"
   },
   {
-    "id": "c_3ddd64f1e8",
+    "id": "c_0e2b54b7da",
     "kind": "news",
     "language": "en",
     "topicTags": [
       "ai",
       "tech"
     ],
-    "headline": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
+    "headline": "A Few Last Words Before 2027 Changes The Human Race Forever",
     "bullets": [
-      "Dec 31 : US federal aviation officials have finalized an agreement that would allow the government to invest in Air Space Intelligence, a startup behind an artificial intelligence tool used to help manage air traffic, the Federal Aviation Administration said",
-      "Dec 31 : US federal aviation officials have finalized an agreement that would allow the government to invest in Air Space Intelligence, a startup behind an artificial intelligence tool used to help m"
+      "A Few Last Words Before 2027 Changes The Human Race Forever Submitted by QTR's Fringe Finance I’ve sat down to write a few of these year-end columns and my annual “being thankful” Thanksgiving piece a few times now since the blog’s inception, but I can’t r",
+      "Submitted by QTR's Fringe Finance Ive sat down to write a few of these year-end columns and my annual being thankful Thanksgiving piece a few times now since the blogs inception, but I cant remember"
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
-    "estimatedSeconds": 24,
-    "publishedAt": "2026-12-31T19:17:33Z",
+    "estimatedSeconds": 27,
+    "publishedAt": "2027-01-01T04:30:00Z",
     "sources": [
       {
-        "publisher": "CNA",
-        "url": "https://www.channelnewsasia.com/business/faa-finalizes-deal-potential-stake-in-ai-startup-air-space-intelligence-6745221",
+        "publisher": "Zerohedge.com",
+        "url": "https://www.zerohedge.com/markets/few-last-words-2027-changes-human-race-forever",
         "tier": 1,
-        "publishedAt": "2026-12-31T19:17:33Z"
+        "publishedAt": "2027-01-01T04:30:00Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": "https://dam.mediacorp.sg/image/upload/s--2uVBWEeK--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-31T192018Z_1_LYNXMPEMBU0W4_RTROPTP_3_AI-TECHNOLOGY.JPG?itok=MNRNPWWx"
+    "imageUrl": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Screenshot%202026-12-31%20at%2009.46.13.png"
   },
   {
-    "id": "c_fa095168cf",
+    "id": "c_bdac653f3e",
     "kind": "news",
     "language": "en",
     "topicTags": [
       "world",
       "geopolitics"
     ],
-    "headline": "Kucherov suspended without pay by Lightning, will be traded",
+    "headline": "Andy Cohen Details Proposal During New Year’s Eve Coverage With Anderson Cooper",
     "bullets": [
-      "Forward awaits deal after ‘recent behavior has fallen short’ of Tampa Bay’s standards",
-      "BriseBois said that, by coincidence, Milstein was to come to his home for a meeting Thursday and confirmed that the agent has permission to speak with other teams about a possible trade."
+      "As Andy Cohen prepares to kiss his fiancé at midnight, CNN's 'New Year's Eve Live' co-host is sharing his love story while ringing in 2027.",
+      "As Andy Cohen prepares to kiss his fiancé at midnight, CNN‘s New Year’s Eve Live co-host is sharing his love story while ringing in 2027.",
+      "On Thursday, the Emmy winner detailed his proposal to Kevin"
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
     "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T18:28:59Z",
+    "publishedAt": "2027-01-01T03:05:00Z",
     "sources": [
       {
-        "publisher": "NHL News",
-        "url": "https://www.nhl.com/news/nikita-kucherov-suspended-by-tampa-bay-lightning",
+        "publisher": "Deadline",
+        "url": "http://deadline.com/2026/12/andy-cohen-details-proposal-new-years-eve-anderson-cooper-1237261151/",
         "tier": 1,
-        "publishedAt": "2026-12-31T18:28:59Z"
+        "publishedAt": "2027-01-01T03:05:00Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798663912/prd/iqi4jinm5e10jpttyn1q.jpg"
+    "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2254213383.jpg?w=1024"
   },
   {
-    "id": "c_b83fdc4330",
+    "id": "c_1af4bcc39e",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "markets",
+      "world"
+    ],
+    "headline": "Markets are closed in Asia, set to reopen next week for the new year",
+    "bullets": [],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-01T03:02:00Z",
+    "sources": [
+      {
+        "publisher": "Google News",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcnl2WVBpSmNpTlBqRVhjRl9pZDdGZ25wWjJ4cWR1Rnc1Y0U3UjV2WjVobWNOQ3lqTHE3bnc4SGpjZjNpRGhHTWQxanBRU0pRcW9TeGxsdzlQYWlsWHp5Y2NReUtja2c2aWVlVWpCWWJQaGU4dWNTWW9janFzTXBqTTBiSlYzVng2R296NGZibkdSMWpQYzNFU3dwdVVpM1QtV003QzlGRQ?oc=5",
+        "tier": 1,
+        "publishedAt": "2027-01-01T03:02:00Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_e9552c4015",
     "kind": "news",
     "language": "en",
     "topicTags": [
       "world",
       "geopolitics"
     ],
-    "headline": "Andy Cohen and finance executive Kevin Sobieski are engaged: See the proposal pic",
+    "headline": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+    "bullets": [],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-01T02:39:53Z",
+    "sources": [
+      {
+        "publisher": "Google News",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
+        "tier": 1,
+        "publishedAt": "2027-01-01T02:39:53Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_ee1c96b113",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "world",
+      "geopolitics"
+    ],
+    "headline": "Trump’s East Potomac golf course plan clears federal planning commission",
     "bullets": [
-      "The couple was first photographed holding hands in public on June 2 after celebrating Cohen's 58th birthday in New York City. They had been dating privately",
-      "Andy Cohen is engaged!",
-      "The Watch What Happens Live host shared the news on New Year's Eve with a beachside photo showing him down on one knee in front of businessman Kevin Sobieski."
+      "The National Capital Planning Commission’s approval of Trump’s plan to turn the park into a championship golf course could face a legal challenge.",
+      "A federal planning commission on Thursday approved President Donald Trumps plan to transform East Potomac Park into a championship golf course, clearing a major hurdle for a project that has drawn pa"
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
     "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T18:03:48Z",
+    "publishedAt": "2027-01-01T02:24:46Z",
     "sources": [
       {
-        "publisher": "Yahoo Entertainment",
-        "url": "https://www.yahoo.com/entertainment/celebrity/article/andy-cohen-and-finance-executive-kevin-sobieski-are-engaged-see-the-proposal-pic-171949946.html",
+        "publisher": "The Washington Post",
+        "url": "https://www.washingtonpost.com/sports/2026/12/31/trumps-east-potomac-golf-course-plan-clears-federal-planning-commission/",
         "tier": 1,
-        "publishedAt": "2026-12-31T18:03:48Z"
+        "publishedAt": "2027-01-01T02:24:46Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": "https://s.yimg.com/lo/mysterio/api/a9ee68f6980dfcd77fbfe9b3bfc93293148e18fcff3c3be44a8eb4f2af2d690b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fc91d1eaf-eb1c-4b91-bd8a-a4ae8fbeaa82"
+    "imageUrl": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/CACJBCGMIALW4DXOD66EZPRZPM.jpg&w=1440"
   },
   {
-    "id": "c_0997de810a",
+    "id": "c_091b7a7e60",
     "kind": "news",
     "language": "en",
     "topicTags": [
       "world",
       "geopolitics"
     ],
-    "headline": "Falcons plan to release James Pearce",
+    "headline": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
     "bullets": [
-      "Pearce was a 2025 first-round pick, but is already out in Atlanta.",
-      "Falcons defensive end James Pearce did not practice on Wednesday due to disciplinary reasons and his time with the team has reportedly come to an end.",
-      "After Jonathan Jones of TheAthletic.com report"
+      "A powerful dayslong atmospheric river rain event in California caused flooding, rescues and the unprecedented postponement of the Rose Parade, with the most powerful effects in Los Angeles forecast for New Year’s Eve.",
+      "Los Angeles Mayor Nithya Raman on Thursday morning warned Angelenos about whats to come as they get ready to head out for New Years Eve plans.",
+      "She said city agencies have been activated and are ready"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 23,
+    "publishedAt": "2027-01-01T01:46:00Z",
+    "sources": [
+      {
+        "publisher": "NBC News",
+        "url": "https://www.nbcnews.com/weather/storms/rains-hit-california-major-atmospheric-river-storm-new-years-rcna617158",
+        "tier": 1,
+        "publishedAt": "2027-01-01T01:46:00Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261230-la-downtown-rain-vsb-2039-7964ac.jpg"
+  },
+  {
+    "id": "c_e4b05b59d3",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "world",
+      "geopolitics"
+    ],
+    "headline": "At least 60 dead after avalanche buries Kashmir village",
+    "bullets": [
+      "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "\"The moment weather improves, the authorities are also preparing to shift other inhabitants of the area to safer places in view of the bad weather forecast over the next few days,\" Singh said in an X"
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
     "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T17:47:14Z",
+    "publishedAt": "2027-01-01T01:43:18Z",
     "sources": [
       {
-        "publisher": "NBCSports.com",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-plan-to-release-james-pearce",
+        "publisher": "BBC News",
+        "url": "https://www.bbc.com/news/articles/cw0778394981o",
         "tier": 1,
-        "publishedAt": "2026-12-31T17:47:14Z"
+        "publishedAt": "2027-01-01T01:43:18Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": "https://nbcsports.brightspotcdn.com/dims4/default/9930115/2147483647/strip/true/crop/5638x3171+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2Fcb%2Fb934ebd0492990cc6c6900cc14a2%2F2309403348.jpg"
+    "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"
   },
   {
-    "id": "c_bf1d5b1638",
+    "id": "c_9fa6e40f84",
     "kind": "news",
     "language": "en",
     "topicTags": [
-      "world",
-      "geopolitics"
+      "markets",
+      "world"
     ],
-    "headline": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+    "headline": "Norfolk Southern settles with Ohio and Pennsylvania over 2023 East Palestine train derailment",
     "bullets": [
-      "President Donald Trump has signed a bill into law that will ban Chinese vehicles from the United States for at least 15 years. The Republican president's decision Wednesday helps American auto companies that are fighting to compete against a booming Chinese a",
-      "WEST PALM BEACH, Fla.",
-      "(AP) President Donald Trump has signed a bill that will ban Chinese vehicles from the United States for at least 15 years, delivering a victory to American auto companies that a"
+      "Ohio and Pennsylvania announced settlement agreements with Norfolk Southern Thursday over the disastrous 2023 train derailment in East Palestine, Ohio. The Ohio settlement, totaling $160 million, includes at least $111 million to pay for healthcare programs f",
+      "Ohio and Pennsylvania announced settlement agreements with Norfolk Southern on Thursday over the disastrous 2023 train derailment in East Palestine, Ohio.",
+      "The Ohio settlement, totaling $160 million,"
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
-    "estimatedSeconds": 26,
-    "publishedAt": "2026-12-31T17:28:00Z",
+    "estimatedSeconds": 21,
+    "publishedAt": "2027-01-01T01:42:00Z",
     "sources": [
       {
         "publisher": "Associated Press",
-        "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
+        "url": "https://apnews.com/article/ohio-settlement-norfolk-southern-east-palestine-6f6c0c14878b53f41cc6c1eb5146e17e",
         "tier": 1,
-        "publishedAt": "2026-12-31T17:28:00Z"
+        "publishedAt": "2027-01-01T01:42:00Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": "https://dims.apnews.com/dims4/default/25cf738/2147483647/strip/true/crop/2980x1986+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fdc%2Fc7%2Fea29306990b79ea273f69ddfd6b4%2F500defe376ed4342b2944919699ebead"
+    "imageUrl": "https://dims.apnews.com/dims4/default/d33a1bc/2147483647/strip/true/crop/4617x3078+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F4c%2F1c%2F58068488d3e202a4a1a0cadde1d4%2Fff7695cfca6f42c096306c75b54c2727"
+  },
+  {
+    "id": "c_c4755c6273",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "world",
+      "geopolitics"
+    ],
+    "headline": "Confessed Idaho killer Bryan Kohberger’s sister tells FBI he was ‘acting weird’ before arrest",
+    "bullets": [
+      "A newly released FBI interview with the sister of confessed University of Idaho killer Bryan Kohberger shows her telling investigators that the family noticed her brother acting strangely before his arrest. Kohberger was arrested in 2022 for the murders of fo",
+      "BOISE, Idaho (AP) Bryan Kohbergers family noticed him acting strangely before he was arrested for the murder of four University of Idaho students and at one point even discussed the possibility of hi"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 25,
+    "publishedAt": "2027-01-01T01:21:00Z",
+    "sources": [
+      {
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/bryan-kohberger-university-of-idaho-murders-dbdb63d43194356fedf3bb992fc90d2b",
+        "tier": 1,
+        "publishedAt": "2027-01-01T01:21:00Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://dims.apnews.com/dims4/default/12119e6/2147483647/strip/true/crop/3802x2534+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F81%2Fe3%2F5e5d77a758287508f7bf26ba316d%2F51facc3e05944779a7e8fd5af7bc958e"
+  },
+  {
+    "id": "c_8e0fedd686",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "world",
+      "geopolitics"
+    ],
+    "headline": "‘The Good Place’ star Jameela Jamil details devastating health battle that left her bed-bound for months: ‘Never been so sick’",
+    "bullets": [
+      "Jamil has been open about her health struggles over the years.",
+      "Jameela Jamil looked back on a year of health challenges in a heartbreaking new social media upload.",
+      "“2026 was a no for me,” she captioned an upload containing snapshots from the past year, adding,"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-01T00:55:00Z",
+    "sources": [
+      {
+        "publisher": "Page Six",
+        "url": "https://pagesix.com/2026/12/31/celebrity-news/jameela-jamil-details-health-battle-that-left-her-bed-bound/",
+        "tier": 1,
+        "publishedAt": "2027-01-01T00:55:00Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153407896.jpg?quality=75&strip=all&w=1200"
+  },
+  {
+    "id": "c_5dad2cdf9b",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "markets",
+      "world"
+    ],
+    "headline": "New Year's Day 2027: What's open and closed among major retailers, grocery stores and restaurants",
+    "bullets": [
+      "Find out what’s open and closed on New Year's Day 2027, including holiday store hours for Walmart, Target, Costco, Whole Foods, CVS, McDonald’s and more.",
+      "As Americans ring in the new year Friday, shoppers and diners will want to plan around modified holiday schedules.",
+      "Whether you want to grab a cup of coffee or a last-minute grocery item, here is wha"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-01T00:42:00Z",
+    "sources": [
+      {
+        "publisher": "Fox Business",
+        "url": "https://www.foxbusiness.com/lifestyle/new-years-day-2027-whats-open-closed-major-retailers-grocery-stores-restaurants",
+        "tier": 1,
+        "publishedAt": "2027-01-01T00:42:00Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2025/01/0/0/starbucks-.jpg?ve=1&tl=1"
+  },
+  {
+    "id": "c_c9a920f261",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "science"
+    ],
+    "headline": "8 leading scientists leaving overseas posts for China's newly established universities",
+    "bullets": [
+      "Some of the world's leading scientists have recently left or announced plans to leave posts in the U. S., Canada and Singapore for China's newly established academic institutions.",
+      "VnExpress International highlights eight of the most prominent scientists recruited by China's new academic institutions over the past two years."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2027-01-01T00:20:06Z",
+    "sources": [
+      {
+        "publisher": "Vnexpress.net",
+        "url": "https://e.vnexpress.net/news/tech/personalities/8-leading-scientists-leaving-overseas-posts-for-china-s-newly-established-universities-5159684.html",
+        "tier": 1,
+        "publishedAt": "2027-01-01T00:20:06Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://vcdn1-english.vnecdn.net/2026/12/24/professionalportraitroster-179-5337-6024-1798096391.png?w=680&h=0&q=100&dpr=1&fit=crop&s=bEr2IvzPxuM5H7vh1hjU_Q"
+  },
+  {
+    "id": "c_ab577d7f04",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "world",
+      "geopolitics"
+    ],
+    "headline": "How to Watch 'Dick Clark's New Year's Rockin' Eve' for Free Online to See Lainey Wilson, RAYE, Ne-Yo & More",
+    "bullets": [
+      "The annual event will air live on ABC on Thursday, Dec. 31, 2026, across several U. S. cities. If you don't have cable, we've found some workarounds to watch online for free.",
+      "All products and services featured are independently chosen by editors.",
+      "However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain aud"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 21,
+    "publishedAt": "2027-01-01T00:00:56Z",
+    "sources": [
+      {
+        "publisher": "Billboard",
+        "url": "http://www.billboard.com/culture/product-recommendations/dick-clarks-new-years-rockin-eve-how-to-watch-online-free-2-1236414217/",
+        "tier": 1,
+        "publishedAt": "2027-01-01T00:00:56Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://www.billboard.com/wp-content/uploads/2026/12/How-to-Watch-Dick-Clarks-New-Years-Rockin-Eve-for-Free-Online.png?w=720"
+  },
+  {
+    "id": "c_80c6c21a88",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "markets",
+      "world"
+    ],
+    "headline": "NSA issues rare public warning on AI's threat to digital security",
+    "bullets": [
+      "The National Security Agency warns that advances in artificial intelligence could threaten the digital security that locks down services like online banking, messaging and web browsing. It has only added to the concern that the rapid advancements made by AI c",
+      "The National Security Agency warns that advances in artificial intelligence could threaten the digital security that locks down services like online banking, messaging and web browsing."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 22,
+    "publishedAt": "2026-12-31T23:55:39Z",
+    "sources": [
+      {
+        "publisher": "PBS",
+        "url": "https://www.pbs.org/newshour/show/ai-warningsnsa-issues-rare-public-warning-on-ais-threat-to-digital-security",
+        "tier": 1,
+        "publishedAt": "2026-12-31T23:55:39Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/ai-1-1024x683.jpg"
+  },
+  {
+    "id": "c_7f71cbbda2",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "tech",
+      "ai"
+    ],
+    "headline": "Galaxy S27 Ultra price leak reflects Samsung's willingness to sacrifice market share",
+    "bullets": [],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T23:15:42Z",
+    "sources": [
+      {
+        "publisher": "PhoneArena",
+        "url": "https://www.phonearena.com/news/samsung-galaxy-s27-plus-ultra-price_id185873",
+        "tier": 1,
+        "publishedAt": "2026-12-31T23:15:42Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_bad058295b",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "world",
+      "geopolitics"
+    ],
+    "headline": "Respiratory illnesses surge as doctors warn of difficult winter ahead",
+    "bullets": [
+      "Emergency rooms and urgent care centers are seeing a surge in patients with respiratory illnesses.",
+      "PHILADELPHIA (WPVI) -- Emergency rooms and urgent care centers are seeing a surge in patients with respiratory illnesses as doctors warn that flu, COVID-19 and RSV could make for a difficult winter."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T23:12:33Z",
+    "sources": [
+      {
+        "publisher": "WPVI-TV",
+        "url": "https://6abc.com/post/respiratory-illnesses-surge-doctors-warn-difficult-winter-ahead/20214196/",
+        "tier": 1,
+        "publishedAt": "2026-12-31T23:12:33Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://cdn.abcotvs.com/dip/images/20214780_123126-wpvi-flu-5-vid-vid.jpg?w=1600"
+  },
+  {
+    "id": "c_bf3efb323d",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "markets",
+      "world"
+    ],
+    "headline": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+    "bullets": [
+      "Nvidia could spring a big surprise in the New Year.",
+      "ByHarsh ChauhanDec 31, 2026 at 5:33PM EST Key Points Nvidia can win back investor confidence in 2027 by consistently clocking stronger-t"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T22:53:01Z",
+    "sources": [
+      {
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/31/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-2027/",
+        "tier": 1,
+        "publishedAt": "2026-12-31T22:53:01Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F68f19fd828e6ae50f1f0e0a61c8c2855d6d4247c-1280x854.jpg&w=1200&op=resize"
+  },
+  {
+    "id": "c_ae92bbbb44",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "markets",
+      "world"
+    ],
+    "headline": "Uber driver admits targeting elderly passenger in shocking $26K credit card scam, police say",
+    "bullets": [
+      "Daniel Cantu allegedly turned a Florida woman's $18 Uber ride into a $26,522.50 credit card charge, telling Bradenton police he targeted seniors.",
+      "A Florida Uber driver allegedly turned a 90-year-old woman's $17.97 ride home from a hair salon into a $26,522.50 credit card charge, telling police he deliberately targeted her because he believed e"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T22:22:25Z",
+    "sources": [
+      {
+        "publisher": "Fox News",
+        "url": "https://www.foxnews.com/us/uber-driver-admits-targeting-elderly-passenger-shocking-26k-credit-card-scam-police-say",
+        "tier": 1,
+        "publishedAt": "2026-12-31T22:22:25Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/florida-uber-driver-daniel-cantu-elderly-passenger-scam.png"
+  },
+  {
+    "id": "c_f278b47ac0",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "markets",
+      "world"
+    ],
+    "headline": "Bay Area fireworks: Here is the rain and cloud forecast for tonight",
+    "bullets": [
+      "Will San Francisco New Years'e Eve fireworks be visible? Yes, but it may be rainy.",
+      "Fireworks erupt in the sky over San Francisco Bay with the city skyline in the background on Jan.",
+      "This year, the show could be rainy, though it could also be dry: With scattered showers abou"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T22:01:27Z",
+    "sources": [
+      {
+        "publisher": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/weather-forecast/article/fireworks-rain-sf-bay-area-22604609.php",
+        "tier": 1,
+        "publishedAt": "2026-12-31T22:01:27Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://s.hdnux.com/photos/01/70/25/33/31545056/3/rawImage.jpg"
+  },
+  {
+    "id": "c_9d21d3f879",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "markets",
+      "world"
+    ],
+    "headline": "Favorite breakfast dining chain files Chapter 11 bankruptcy",
+    "bullets": [],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T21:53:53Z",
+    "sources": [
+      {
+        "publisher": "TheStreet",
+        "url": "https://www.thestreet.com/restaurants/batter-berries-breakfast-chain-files-chapter-11-bankruptcy",
+        "tier": 1,
+        "publishedAt": "2026-12-31T21:53:53Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_35855bd30c",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "markets",
+      "world"
+    ],
+    "headline": "Elon Musk Ends 2026 With $953.2 Billion—Worth More Than Samsung, Argentina And More",
+    "bullets": [],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T21:45:59Z",
+    "sources": [
+      {
+        "publisher": "Forbes",
+        "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/31/elon-musk-ends-2026-with-9532-billion-worth-more-than-samsung-argentina-and-more/",
+        "tier": 1,
+        "publishedAt": "2026-12-31T21:45:59Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c_f5d5592d8a",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "markets",
+      "world"
+    ],
+    "headline": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+    "bullets": [
+      "The president approved a 15% tariff on copper imports, and is also reportedly considering major military strikes against Iran.",
+      "Its hardly a quiet day in markets to end the year.",
+      "President Trump overnight shocked markets by signing a 15% tariff on refined copper imports, effective Jan."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T21:40:32Z",
+    "sources": [
+      {
+        "publisher": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
+        "tier": 1,
+        "publishedAt": "2026-12-31T21:40:32Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://cdn.sanity.io/images/s3y3vcno/production/8de9deaf11e559ec3f282a3800695e9d5f5e6546-5616x3744.jpg?auto=format&fit=crop&crop=focalpoint&w=1200&h=675&q=75"
+  },
+  {
+    "id": "c_35f2a08004",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "markets",
+      "world"
+    ],
+    "headline": "FAA strikes deal for ownership stake in air traffic AI company",
+    "bullets": [
+      "Air Space Intelligence has developed an artificial intelligence tool for the agency to manage flights.",
+      "The Federal Aviation Administration said Thursday that it has struck a deal that could lead to an ownership stake in a company that created an artificial intelligence-powered flight management tool."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T21:36:00Z",
+    "sources": [
+      {
+        "publisher": "Politico",
+        "url": "https://www.politico.com/news/2026/12/31/faa-stake-ai-contractor-01231919",
+        "tier": 1,
+        "publishedAt": "2026-12-31T21:36:00Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F34%2F0d%2Fd504ab524543a71599f625bc061c%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2239436646"
+  },
+  {
+    "id": "c_f47ba7d0b2",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "tech",
+      "ai"
+    ],
+    "headline": "Millions of iPhones may be vulnerable to hackers, experts say. Here's how to protect your device.",
+    "bullets": [
+      "Security experts said they've recorded hackers quickly changing tactics to exploit security vulnerabilities in some iPhones.",
+      "Hackers are rapidly refining an attack that could expose data on millions of iPhones without Apple's latest software update, security experts warn.",
+      "The attack, dubbed \"d0wnp0ur,\" was identified by b"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T21:30:00Z",
+    "sources": [
+      {
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/iphone-vulnerable-hackers-update-ios-27/",
+        "tier": 1,
+        "publishedAt": "2026-12-31T21:30:00Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/31/e13fb39a-87af-4315-bf0a-417ecabe422e/thumbnail/1200x630/98c2c42c959f64723cf32ee508ce320c/gettyimages-2295236500.jpg"
+  },
+  {
+    "id": "c_0a70bc0c5b",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "tech",
+      "ai"
+    ],
+    "headline": "Car Keys in Apple Wallet rolling out for two major new vehicle brands",
+    "bullets": [
+      "Car Keys in Apple Wallet keep expanding, and the latest rollouts include vehicles from two popular new brands: Chevrolet and GMC.",
+      "Car Keys in Apple Wallet keep expanding to more vehicles, and the latest rollouts include vehicles from two popular new brands: Chevrolet and GMC.",
+      "This fall GM announced its plans to bring Apple Wal"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T19:26:00Z",
+    "sources": [
+      {
+        "publisher": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
+        "tier": 1,
+        "publishedAt": "2026-12-31T19:26:00Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-wallet-27.jpg?quality=82&strip=all&resize=1200,628"
+  },
+  {
+    "id": "c_99e10108b8",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "tech",
+      "ai"
+    ],
+    "headline": "Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings",
+    "bullets": [
+      "The pirated version of the Steam indie game Antopolis: The Ant Colony Simulator sounds like something straight out of a creepypasta",
+      "Emily Hortons Antopolis: The Ant Colony Simulator, a relatively new real-time strategy and colony sim that was released on December 16, mostly just came and went when it dropped on Steam this month."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T19:00:14Z",
+    "sources": [
+      {
+        "publisher": "Kotaku",
+        "url": "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
+        "tier": 1,
+        "publishedAt": "2026-12-31T19:00:14Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://kotaku.com/app/uploads/2026/12/Antopolis-The-Ant-Colony-Simulator-pirated-image-with-Amelie-FitGirl-altered-image.jpg"
+  },
+  {
+    "id": "c_787488f77b",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "tech",
+      "ai"
+    ],
+    "headline": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "bullets": [
+      "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "It’s been a rough year for some AI startups.",
+      "In October, chatbot platform Character.ai filed for bankruptcy just five years after its founding."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T18:30:00Z",
+    "sources": [
+      {
+        "publisher": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+        "tier": 1,
+        "publishedAt": "2026-12-31T18:30:00Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797"
+  },
+  {
+    "id": "c_5781206dac",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "tech",
+      "ai"
+    ],
+    "headline": "New Year’s Eve 1999: Why the Y2K bug didn’t bite",
+    "bullets": [
+      "Was the fear of a global computer meltdown all hype, or a disaster narrowly averted?",
+      "Bank accounts would disappear.",
+      "Life support systems would blink out."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T18:03:46Z",
+    "sources": [
+      {
+        "publisher": "The Washington Post",
+        "url": "https://www.washingtonpost.com/nation/2026/12/31/why-y2k-bug-didnt-bite/",
+        "tier": 1,
+        "publishedAt": "2026-12-31T18:03:46Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/JAPO56SJHVSDT6NGWNLIPNFXQM.jpg&w=1440"
+  },
+  {
+    "id": "c_e0507df489",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "science"
+    ],
+    "headline": "Turning plants into efficient biofactories",
+    "bullets": [
+      "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considerable potential for using plants as production platforms for biomaterials, high-v",
+      "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA.",
+      "This offers considerable potential for u"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 23,
+    "publishedAt": "2026-12-31T18:00:01Z",
+    "sources": [
+      {
+        "publisher": "Phys.Org",
+        "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
+        "tier": 1,
+        "publishedAt": "2026-12-31T18:00:01Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://scx2.b-cdn.net/gfx/news/2026/tobacco-plants-carryin.jpg"
+  },
+  {
+    "id": "c_b799d58439",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "tech",
+      "ai"
+    ],
+    "headline": "What Can We Learn From the State of Video Games in 2026? Nothing!",
+    "bullets": [
+      "A complicated year for video games made it hard to figure out what's working and what's not in a troubled industry.",
+      "The end of a year offers a natural moment to reflect on everything thats happened over 12 months and try to make sense of it.",
+      "In my career writing about video games, Ive often taken that opportunity"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T17:30:20Z",
+    "sources": [
+      {
+        "publisher": "Polygon",
+        "url": "https://www.polygon.com/video-game-industry-2026-analysis/",
+        "tier": 1,
+        "publishedAt": "2026-12-31T17:30:20Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/highguard-review-header.jpg?w=1600&h=900&fit=crop"
+  },
+  {
+    "id": "c_91b381fb65",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "tech",
+      "ai"
+    ],
+    "headline": "20 Xbox Game Pass Titles To Get Excited About In 2027",
+    "bullets": [
+      "Will you be resubbing in the new year?",
+      "Image: Pure Xbox As we head into a fresh new year, it's time to look forward to what's coming to Xbox Game Pass in 2027.",
+      "Many games have already been announced for the subscription service next year"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T17:30:00Z",
+    "sources": [
+      {
+        "publisher": "Pure Xbox",
+        "url": "https://www.purexbox.com/features/20-xbox-game-pass-titles-to-get-excited-about-in-2027",
+        "tier": 1,
+        "publishedAt": "2026-12-31T17:30:00Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://images.purexbox.com/8cfce69d98939/1280x720.jpg"
+  },
+  {
+    "id": "c_6e7d8fc5f4",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "science"
+    ],
+    "headline": "Squid Are Breaking the Rules of How Brains Grow",
+    "bullets": [],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T17:19:13Z",
+    "sources": [
+      {
+        "publisher": "Google News",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NaEZydHRYQXJJbVhIal9XSy1rZzlUOTFwV2tyVjZwSER4d3pOQ2NkTFV0Rl9SMU9rWkxzZVVfYm5DTHhOajVEa1JpMHR3cXVTOXJGOGVpLXFwV1BJMGpwSnNfV1hXZjhIZkdNaXczR0ViNF9VQXNFODJaQ1F2Zw?oc=5",
+        "tier": 1,
+        "publishedAt": "2026-12-31T17:19:13Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": null
   },
   {
     "id": "c_f4db96aa21",
@@ -1688,538 +2617,255 @@
     "imageUrl": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_13.jpg?w=1600&h=900&fit=crop"
   },
   {
-    "id": "c_30d2a7ddb8",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "world",
-      "geopolitics"
-    ],
-    "headline": "Louisiana man found dead in canal after alligator attack caught on security camera video",
-    "bullets": [
-      "Derrick Randle was reported missing two days after footage showed him walking along a Louisiana canal.",
-      "A 27-year-old Louisiana man found dead in a canal on Sunday was attacked by an alligator before he drowned, local officials said this week.",
-      "John Parish Sheriff's Office said Derrick Randle"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T16:28:56Z",
-    "sources": [
-      {
-        "publisher": "CBS News",
-        "url": "https://www.cbsnews.com/news/louisiana-alligator-attack-camera-derrick-randle-cause-of-death/",
-        "tier": 1,
-        "publishedAt": "2026-12-31T16:28:56Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/06/29/6bea7401-ac0d-410c-8639-b7d769100e32/thumbnail/1200x630/78c4fa6c53060e5801419e7ba9ed1734/cbsmiami-florida-alligator-2.jpg"
-  },
-  {
-    "id": "c_2140681fa1",
+    "id": "c_d05c1887e7",
     "kind": "news",
     "language": "en",
     "topicTags": [
       "tech",
       "ai"
     ],
-    "headline": "Apple Card is moving to Chase soon, here’s what we know",
+    "headline": "How and where to save passkeys on your Windows PC, Mac, or phone",
     "bullets": [
-      "Apple Card moves from Goldman Sachs to Chase in 24 months. Here's what changes for users and why Goldman paid to exit the partnership.",
-      "In January, Apple officially announced that Chase is set to become the new issuer of Apple Card.",
-      "At the time, Apple said the the transition from Goldman Sachs to Chase will occur in approximately 24"
+      "Passkeys have finally gone mainstream, but the process of saving and managing passkeys still has a few confusing spots. Here's what you need to know.",
+      "Passkeys make online life more secure, and they’re more convenient.",
+      "You can save passkeys on a device or sync them with a password manager."
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
     "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T16:08:00Z",
+    "publishedAt": "2026-12-31T17:05:14Z",
     "sources": [
       {
-        "publisher": "9to5Mac",
-        "url": "https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know/",
+        "publisher": "ZDNet",
+        "url": "https://www.zdnet.com/tech/how-and-where-to-save-passkeys-on-your-windows-pc-mac-or-mobile-device/",
         "tier": 1,
-        "publishedAt": "2026-12-31T16:08:00Z"
+        "publishedAt": "2026-12-31T17:05:14Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": "https://9to5mac.com/wp-content/uploads/sites/6/2026/01/apple-card-chase.jpg?quality=82&strip=all&resize=1200,628"
+    "imageUrl": "https://www.zdnet.com/wp-content/uploads/sites/3/save-your-passkey_8b6b7d.jpeg"
   },
   {
-    "id": "c_61ac700a17",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "world",
-      "geopolitics"
-    ],
-    "headline": "First nations welcome in 2027 as world celebrates a new year",
-    "bullets": [
-      "Auckland in New Zealand became the first major city in the world to welcome 2027, setting the stage for New Year celebrations across the globe.",
-      "SYDNEY, AustraliaAuckland in New Zealand and Sydney in Australia welcomed 2027 with spectacular fireworks on Thursday, kicking off New Years celebrations around the globe amid heightened security and"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T16:06:00Z",
-    "sources": [
-      {
-        "publisher": "WESH Orlando",
-        "url": "https://www.wesh.com/article/first-nations-welcome-in-2027-as-world-celebrates-a-new-year/74822644",
-        "tier": 1,
-        "publishedAt": "2026-12-31T16:06:00Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://kubrick.htvapps.com/htv-prod/images/4781a677-3b99-45d9-ac81-8be768ecc988.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.125xh&resize=1200%3A*"
-  },
-  {
-    "id": "c_1be865bba1",
+    "id": "c_3be039379b",
     "kind": "news",
     "language": "en",
     "topicTags": [
       "tech",
       "ai"
     ],
-    "headline": "The Best Video Game Moments Of 2026",
+    "headline": "Your 2027 fitness era starts here: Jennifer Aniston swears by this workout",
     "bullets": [
-      "From big narrative reveals to little mechanical moments, here are some of our favorite moments in games this year",
-      "Every year we make sweeping declarations about the best games we played in the previous 12 months, but while we can talk in broad strokes about our favorites each December, its also important to talk"
+      "Pvolve into a healthier you.",
+      "New York Post may be compensated and/or receive an affiliate commission if you click or buy through our links.",
+      "Featured pricing is subject to change."
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
     "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T16:00:39Z",
+    "publishedAt": "2026-12-31T17:05:00Z",
     "sources": [
       {
-        "publisher": "Kotaku",
-        "url": "https://kotaku.com/the-best-video-game-moments-of-2026-2001014918",
+        "publisher": "New York Post",
+        "url": "https://nypost.com/2026/12/31/shopping/kickstart-your-2027-fitness-goals-with-jennifer-anistons-pvolve-workout/",
         "tier": 1,
-        "publishedAt": "2026-12-31T16:00:39Z"
+        "publishedAt": "2026-12-31T17:05:00Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": "https://kotaku.com/app/uploads/2026/12/best-moments.jpg"
+    "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/pvolve.png?w=1200"
   },
   {
-    "id": "c_f9f3f71c33",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "world",
-      "geopolitics"
-    ],
-    "headline": "GloRilla Charged With Felony Marijuana Possession",
-    "bullets": [
-      "GloRilla has officially been indicted on a felony drug charge after cops allegedly discovered more than 2.8 pounds of weed inside her Georgia home last year.",
-      "According to court documents, obtained b"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T15:57:01Z",
-    "sources": [
-      {
-        "publisher": "TMZ",
-        "url": "https://www.tmz.com/2026/12/31/glorilla-charged-marijuana-possession/",
-        "tier": 1,
-        "publishedAt": "2026-12-31T15:57:01Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://imagez.tmz.com/image/d9/16by9/2026/12/31/d9660391f79a4c1ba73e7b5ef996d036_xl.jpg"
-  },
-  {
-    "id": "c_55ddbae474",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "markets",
-      "world"
-    ],
-    "headline": "We got a copy of a scammer’s computer drive. This is what it revealed",
-    "bullets": [
-      "A Chinese man fled a scam compound in Cambodia with the help of ChatGPT and gave The Associated Press and FRONTLINE a copy of the internal storage drive from his work computer. Forensic analysis of that drive reveals a for-profit ecosystem of deceit powered b",
-      "A Chinese man fled a scam compound in Cambodia with the help of ChatGPT and took the internal storage drive from his work computer with him.",
-      "He gave a copy to The Associated Press and FRONTLINE."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 27,
-    "publishedAt": "2026-12-31T15:50:00Z",
-    "sources": [
-      {
-        "publisher": "Associated Press",
-        "url": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-takeaways-b1d2677a2f4d23a78653bc71b4aebb95",
-        "tier": 1,
-        "publishedAt": "2026-12-31T15:50:00Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://dims.apnews.com/dims4/default/6af6380/2147483647/strip/true/crop/4664x3115+0+0/resize/1200x801!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F98%2F90%2F5e66a0d64972739c6c12d720ba88%2Fedb7da7a013a4a44a0144f6e7f171904"
-  },
-  {
-    "id": "c_fd75b9cf9d",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "markets",
-      "world"
-    ],
-    "headline": "Wall Street sees S&P 500 rising in 2027 — but it's split on how high it can go",
-    "bullets": [
-      "Wall Street sees the S&P 500 climbing next year, but strategists are divided on how high it can go.",
-      "Wall Street strategists are looking past a volatile finish to 2026, betting on another strong year for stocks in 2027 even as interest rates are expected to rise twice more."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T15:45:27Z",
-    "sources": [
-      {
-        "publisher": "Yahoo Entertainment",
-        "url": "https://finance.yahoo.com/markets/article/wall-street-sees-sp-500-rising-in-2027--but-split-on-how-high-it-can-go-154527870.html",
-        "tier": 1,
-        "publishedAt": "2026-12-31T15:45:27Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://s.yimg.com/lo/mysterio/api/4b8c0f0c97438246b2d25e7bfc29fe9cf52b9d654639a18f624e9eeac77b5aec/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Ff62a728a-51a7-46e8-8c42-0e8c53c5f4e1"
-  },
-  {
-    "id": "c_d4e618979a",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "markets",
-      "world"
-    ],
-    "headline": "Underexplained Predictions For 2027",
-    "bullets": [
-      "This is what’s going to happen in 2027, according to the Defector staff. Patrick Redford Sabrina Imbler Samer Kalaf Barry Petchesky Tom Ley Ray Ratto Kelsey McKinney Rachelle Hampton"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T15:42:00Z",
-    "sources": [
-      {
-        "publisher": "Defector.com",
-        "url": "https://defector.com/underexplained-predictions-for-2027",
-        "tier": 1,
-        "publishedAt": "2026-12-31T15:42:00Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-686940887.jpg"
-  },
-  {
-    "id": "c_23ded265a4",
+    "id": "c_33a4ae4ae4",
     "kind": "news",
     "language": "en",
     "topicTags": [
       "tech",
       "ai"
     ],
-    "headline": "iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change",
+    "headline": "23 Of The Funniest And Weirdest Finds From Online Marketplaces",
     "bullets": [
-      "Next year's iPhone 20 Pro is rumored to have an all-new design, and the latest leaks offer more details on two potential updates.",
-      "Next year’s iPhone 20 Pro is rumored to have an all-new design, and the latest leaks offer more details on two potential updates.",
-      "It’s been a busy couple of weeks for iPhone 20 Pro updates."
+      "The mysteries and oddities of things that people try to sell online.",
+      "When it comes to buying and selling things online, the possibilities are endless.",
+      "Being able to sell things online is a great thing."
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
     "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T15:25:00Z",
+    "publishedAt": "2026-12-31T17:00:00Z",
     "sources": [
       {
-        "publisher": "9to5Mac",
-        "url": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change/",
+        "publisher": "Knowyourmeme.com",
+        "url": "https://trending.knowyourmeme.com/editorials/collections/23-of-the-funniest-and-weirdest-finds-from-online-marketplaces",
         "tier": 1,
-        "publishedAt": "2026-12-31T15:25:00Z"
+        "publishedAt": "2026-12-31T17:00:00Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-19-pro-20-anniversary-max.jpg?quality=82&strip=all&resize=1200,628"
+    "imageUrl": "https://s.yimg.com/lo/mysterio/api/8a36696d60486073d3d635d952db6f3832efa5b5d5bac88057061849c668a3ee/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fknow_your_meme_909%2F3a2d844442a5d75a0a2413f2a4f67a92.jpg"
   },
   {
-    "id": "c_657cf3b29e",
+    "id": "c_73171cbe13",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "tech",
+      "ai"
+    ],
+    "headline": "I Think I Know the Secret to Having More Sex With My Boyfriend. It Involves Beating Our Greatest Addiction.",
+    "bullets": [
+      "We always end up back where we started.",
+      "Sign up for the Slatest to get the most insightful analysis, criticism, and advice out there, delivered to your inbox daily.",
+      "How to Do It is Slates sex advice column."
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T17:00:00Z",
+    "sources": [
+      {
+        "publisher": "Slate Magazine",
+        "url": "https://slate.com/advice/2026/12/sex-advice-frequency-technology-boyfriend.html",
+        "tier": 1,
+        "publishedAt": "2026-12-31T17:00:00Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://compote.slate.com/images/c5180e89-9522-44e7-9c76-d2c156adada9.gif?crop=1560%2C1040%2Cx0%2Cy0&width=1560"
+  },
+  {
+    "id": "c_79dbf15249",
+    "kind": "news",
+    "language": "en",
+    "topicTags": [
+      "tech",
+      "ai"
+    ],
+    "headline": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
+    "bullets": [
+      "Russia has declared Metro developer 4A Games an \"undesirable\" organisation, five weeks before Metro 2039 launches. Here's what it means.",
+      "Russia has declared Metro 2039 developer 4A Games an \"undesirable\" organisation.",
+      "As reported by Novaya Gazeta Europe (thanks, TheGamer), Russia's Prosecutor General's Office made the designation on"
+    ],
+    "whyItMatters": null,
+    "confidence": "confirmed",
+    "risk": "standard",
+    "estimatedSeconds": 20,
+    "publishedAt": "2026-12-31T16:57:30Z",
+    "sources": [
+      {
+        "publisher": "Eurogamer.net",
+        "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+        "tier": 1,
+        "publishedAt": "2026-12-31T16:57:30Z"
+      }
+    ],
+    "disagreement": null,
+    "youtubeId": null,
+    "channel": null,
+    "imageUrl": "https://assetsio.gnwcdn.com/metro-2039_qZB5f9I.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+  },
+  {
+    "id": "c_278b26138c",
     "kind": "news",
     "language": "en",
     "topicTags": [
       "science"
     ],
-    "headline": "A University of Hull team offered food puzzles to 46 city foxes and 60 country foxes. Then one group began treating them like garbage cans - A-Z Animals",
+    "headline": "Party at the Artemis launch pad photo of the day for Dec. 31, 2026",
     "bullets": [
-      "Urban red foxes outperformed their rural counterparts at solving food puzzles. How does this problem-solving impact coexistence with people?",
-      "Not every city fox is a puzzle master, and one group of urbanites failed completely.",
-      "Time in the city matters more than you'd think, and there's a surprising threshold."
+      "NASA's Florida spaceport workforce celebrated the season with a laser light show with the newly rolled out Artemis III rocket."
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
     "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T15:09:00Z",
+    "publishedAt": "2026-12-31T15:52:16Z",
     "sources": [
       {
-        "publisher": "A-z-animals.com",
-        "url": "https://a-z-animals.com/articles/a-university-of-hull-team-offered-food-puzzles-to-46-city-foxes-and-60-country-foxes-then-one-group-began-treating-them-like-garbage-cans/",
+        "publisher": "Space.com",
+        "url": "https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026",
         "tier": 1,
-        "publishedAt": "2026-12-31T15:09:00Z"
+        "publishedAt": "2026-12-31T15:52:16Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": "https://a-z-animals.com/media/2026/08/shutterstock-2446236559-huge-licensed-scaled.jpg"
+    "imageUrl": "https://cdn.mos.cms.futurecdn.net/aPctXRhVV6RR6og4RcHZV-1920-80.jpg"
   },
   {
-    "id": "c_dcc30d96de",
+    "id": "c_a3c4d5794f",
     "kind": "news",
     "language": "en",
     "topicTags": [
-      "world",
-      "geopolitics"
+      "science"
     ],
-    "headline": "Late for Work: Pundits’ Predictions for Ravens-Bengals Game",
+    "headline": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
     "bullets": [
-      "Jeff Zrebiec proposes a New Year’s resolution for the Ravens.",
-      "Only One Pundit Picks Ravens to Upset Bengals The last time the Ravens and Cincinnati Bengals played each other on New Year's Eve, the Bengals, who had a losing record, stunned the crowd at M&T"
+      "NASA’s James Webb Space Telescope has uncovered evidence that a massive star underwent a dramatic internal transformation possibly just hours before exploding. Chemical fingerprints hidden in its scattered remains are allowing astronomers to reconstruct the s",
+      "NASA's James Webb Space Telescope has captured a spectacular new view of the famous supernova remnant Cassiopeia A (Cas A).",
+      "These sprawling clouds of gas and dust are left behind when massive stars e"
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T15:04:44Z",
+    "estimatedSeconds": 23,
+    "publishedAt": "2026-12-31T15:39:44Z",
     "sources": [
       {
-        "publisher": "BaltimoreRavens.com",
-        "url": "https://www.baltimoreravens.com/news/predictions-ravens-bengals-pundits-late-for-work-new-years-resolution",
+        "publisher": "Science Daily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
         "tier": 1,
-        "publishedAt": "2026-12-31T15:04:44Z"
+        "publishedAt": "2026-12-31T15:39:44Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/ravens/xgu90ckfcn8ejtxvgzeh"
+    "imageUrl": "https://www.sciencedaily.com/images/1920/dust-in-cassiopeia-a.webp"
   },
   {
-    "id": "c_994d993c69",
+    "id": "c_34caa5a73e",
     "kind": "news",
     "language": "en",
     "topicTags": [
-      "tech",
-      "ai"
+      "science"
     ],
-    "headline": "Jan Ochoa's Top 10 Games of 2026",
+    "headline": "How Long A Great White Shark Can Go Without Eating",
     "bullets": [
-      "Jan Ochoa's Top 10 Games of 2026 - Jan's list for GiantBomb.com's 2026 Game of the Year extravaganza.",
-      "It's that time of the year again where we gotta order up a list of games!",
-      "But before we do that I want to shout out some people and some things."
+      "A great white shark stores energy in a huge, oily liver, but scientists still disagree on how long one big meal can last. Here is what the research shows.",
+      "A great white shark can travel thousands of kilometers across the ocean in search of food.",
+      "In the eastern Pacific, researchers have tracked great whites traveling from the California coast to offshor"
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
     "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T15:00:00Z",
+    "publishedAt": "2026-12-31T14:45:00Z",
     "sources": [
       {
-        "publisher": "Giantbomb.com",
-        "url": "https://giantbomb.com/articles/jan-ochoas-top-10-games-of-2026",
+        "publisher": "World Atlas",
+        "url": "https://www.worldatlas.com/oceans/how-long-a-great-white-shark-can-go-without-eating.html",
         "tier": 1,
-        "publishedAt": "2026-12-31T15:00:00Z"
+        "publishedAt": "2026-12-31T14:45:00Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": "https://media.giantbomb.com/media--file--my-hero-image-12-25-2026.webp"
-  },
-  {
-    "id": "c_0dee51a32b",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "tech",
-      "ai"
-    ],
-    "headline": "My Friend Died Before GTA 6. Now I’m Playing for Both of Us",
-    "bullets": [
-      "The wait for GTA 6 was too long for some. Three months after my friend died, I'm playing Rockstar's much-anticipated game for the both of us.",
-      "In April 2025, a couple days after celebrating his 26th birthday in seemingly good health, a good friend of mine was diagnosed with metastatic colon cancer.",
-      "Although he tried his best to keep his chi"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T15:00:00Z",
-    "sources": [
-      {
-        "publisher": "IGN",
-        "url": "https://www.ign.com/articles/my-friend-died-before-gta-6-now-im-playing-for-both-of-us",
-        "tier": 1,
-        "publishedAt": "2026-12-31T15:00:00Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://assets-prd.ignimgs.com/2026/12/28/gta6-rip-1798465769276.jpg?width=1280&format=jpg&auto=webp&quality=80"
-  },
-  {
-    "id": "c_439bbffc83",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "tech",
-      "ai"
-    ],
-    "headline": "Warhammer Miniature of the Year 2026 – The winners revealed",
-    "bullets": [
-      "Take a look at your top picks from 2026.",
-      "© Copyright Games Workshop Limited 2026.",
-      "GW, Games Workshop, Citadel, White Dwarf, Space Marine, 40K, Warhammer, Warhammer 40,000, the Aquila Double-headed Eagle logo, Warhammer Age of Sigmar, Battle"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T14:57:35Z",
-    "sources": [
-      {
-        "publisher": "Warhammer-community.com",
-        "url": "https://www.warhammer-community.com/articles/ziurtrih/warhammer-miniature-of-the-year-2026-the-winners-revealed",
-        "tier": 1,
-        "publishedAt": "2026-12-31T14:57:35Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/moty_results-dec31-2-share-upmbqiw39b.jpg"
-  },
-  {
-    "id": "c_b7dc50046b",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "world",
-      "geopolitics"
-    ],
-    "headline": "Military plane crashes into building in Ecuador, killing at least 2 airmen",
-    "bullets": [
-      "Security footage shows the plane veering off the runway, crashing through the perimeter wall and striking a business zone.",
-      "A light military aircraft crashed into a building Wednesday upon landing in southern Ecuador, leaving at least two people dead and an unknown number injured, the defense ministry said."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T14:55:24Z",
-    "sources": [
-      {
-        "publisher": "CBS News",
-        "url": "https://www.cbsnews.com/news/ecuador-military-plane-crash-building-deaths/",
-        "tier": 1,
-        "publishedAt": "2026-12-31T14:55:24Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/426d8164-993f-43c6-96dc-e93138bf7bb9/thumbnail/1200x630/21c1788f2d720fd13e0a510c4e359a54/gettyimages-2311507446.jpg"
-  },
-  {
-    "id": "c_633cfaeebe",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "markets",
-      "world"
-    ],
-    "headline": "SpaceX Lost Anthropic’s AI for Grok “After Getting Caught.” TeraWulf, Anthropic’s $19 Billion Landlord, Could Win",
-    "bullets": [
-      "Anthropic was already looking to move out. Now it has one more reason.",
-      "The New York Times reported that SpaceX engineers training Grok lost access to Anthropics AI after secretly using it for that work, which could strain a compute deal worth roughly $3 billion"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T14:51:21Z",
-    "sources": [
-      {
-        "publisher": "Tikr.com",
-        "url": "https://www.tikr.com/blog/spacex-lost-anthropics-ai-for-grok-after-getting-caught-terawulf-anthropics-19-billion-landlord-could-win",
-        "tier": 1,
-        "publishedAt": "2026-12-31T14:51:21Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://res.cloudinary.com/tikr/images/w_600,h_400,c_scale/f_webp,q_auto/v1793983349/images/elon-musk-at-a-microphone-rocket-launch/elon-musk-at-a-microphone-rocket-launch.png?_i=AA"
-  },
-  {
-    "id": "c_9de2578831",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "world",
-      "geopolitics"
-    ],
-    "headline": "Clint Eastwood’s death certificate reveals surprising decision over his ashes",
-    "bullets": [
-      "Eastwood died at his Carmel, California, ranch on 22 December and was cremated the following day",
-      "The location of Clint Eastwoods ashes has reportedly been disclosed following the Rawhide stars death at 96.",
-      "The four-time Oscar winner was cremated on 23 December, one day after he died peacefully"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T14:44:00Z",
-    "sources": [
-      {
-        "publisher": "The-independent.com",
-        "url": "https://www.the-independent.com/arts-entertainment/films/news/clint-eastwood-death-certificate-ashes-b3110696.html",
-        "tier": 1,
-        "publishedAt": "2026-12-31T14:44:00Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://static.the-independent.com/2026/12/28/12/546e7f6a8b4aafbbd3467803afd51848Y29udGVudHNlYXJjaGFwaSwxNzk4NTQ2NzU4-2.86898680.jpg?width=1200&height=800&crop=1200:800"
+    "imageUrl": "https://www.worldatlas.com/r/w1200-q80/upload/a7/dc/58/shutterstock-2778576283-s3cdn.jpg"
   },
   {
     "id": "c_156fb179bc",
@@ -2253,197 +2899,6 @@
     "imageUrl": "https://scx2.b-cdn.net/gfx/news/hires/2026/experiment-finds-first.jpg"
   },
   {
-    "id": "c_5781206dac",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "markets",
-      "world"
-    ],
-    "headline": "Why the Y2K bug didn’t bite",
-    "bullets": [
-      "Was the fear of a global computer meltdown all hype, or a disaster narrowly averted?",
-      "Bank accounts would disappear.",
-      "Life support systems would blink out."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T14:37:02Z",
-    "sources": [
-      {
-        "publisher": "The Washington Post",
-        "url": "https://www.washingtonpost.com/nation/2026/12/31/why-y2k-bug-didnt-bite/",
-        "tier": 1,
-        "publishedAt": "2026-12-31T14:37:02Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/JAPO56SJHVSDT6NGWNLIPNFXQM.jpg&w=1440"
-  },
-  {
-    "id": "c_5fb50eb648",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "tech",
-      "ai"
-    ],
-    "headline": "South Dakota Dealer Sells 1986 Pontiac Firebird Trans Am WS6 Time Capsule for $25,000",
-    "bullets": [
-      "This two-tone 1986 Pontiac Firebird Trans Am WS6 boasts a fuel-injected 5.0-liter V8, removable T-tops and 27,000 miles on the odometer.",
-      "This is quite the coincidence.",
-      "It was just yesterday that I wrote about a Nebraska dealer selling a 1986 Camaro IROC-Z for $40,000, and here we are, one day later, looking at a 1986 Firebird Trans Am"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T14:34:50Z",
-    "sources": [
-      {
-        "publisher": "autoevolution",
-        "url": "https://www.autoevolution.com/news/south-dakota-dealer-sells-1986-pontiac-firebird-trans-am-ws6-time-capsule-for-25000-280617.html",
-        "tier": 1,
-        "publishedAt": "2026-12-31T14:34:50Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://s1.cdn.autoevolution.com/images/news/south-dakota-dealer-sells-1986-pontiac-firebird-trans-am-ws6-time-capsule-for-25000-280617_1.jpg"
-  },
-  {
-    "id": "c_601761278a",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "markets",
-      "world"
-    ],
-    "headline": "Unemployment benefit applications rise slightly, yet remain near historic lows - ABC News",
-    "bullets": [
-      "The number of Americans filing for unemployment benefits rose slightly but remained near multi-decade lows last week, a sign that layoffs remain relatively rare",
-      "WASHINGTON -- The number of Americans filing for unemployment benefits rose slightly but remained near multi-decade lows last week, a sign that layoffs remain relatively rare.",
-      "The Labor Department r"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T14:29:57Z",
-    "sources": [
-      {
-        "publisher": "Abcnews.com",
-        "url": "https://abcnews.com/Business/wireStory/unemployment-benefit-applications-rise-slightly-remain-historic-lows-139281208",
-        "tier": 1,
-        "publishedAt": "2026-12-31T14:29:57Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://i.abcnewsfe.com/a/69a432ea-93f2-4596-a20d-27bc4daaca5d/wirestory_c679c5d4a0e05f363c52f7557a4d3098_16x9.jpg?w=1600"
-  },
-  {
-    "id": "c_f58b2d1309",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "tech",
-      "ai"
-    ],
-    "headline": "10 worst passwords of 2026 revealed. Is yours on the list?",
-    "bullets": [
-      "NordPass's eighth annual report found \"123456\" topping the world's most common passwords again, with \"admin\" and \"password\" in millions of leaked records.",
-      "Before I tell you the most popular password in the world this year, I want you to take a wild guess.",
-      "Well, here's a little hint."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T14:28:54Z",
-    "sources": [
-      {
-        "publisher": "Fox News",
-        "url": "https://www.foxnews.com/tech/10-worst-passwords-2026-revealed-yours-list",
-        "tier": 1,
-        "publishedAt": "2026-12-31T14:28:54Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Password-Photo-2.jpg"
-  },
-  {
-    "id": "c_e332c35224",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "tech",
-      "ai"
-    ],
-    "headline": "NVIDIA GeForce GTX 1650 Goes RTX: Hidden 2,304 CUDA Cores, RT & Tensor Cores Unlocked, Cyberpunk 2077 Runs Up To 3.54X Faster",
-    "bullets": [
-      "NVIDIA GTX 1650 owners unlock hidden CUDA, RT and Tensor cores, matching the RTX 2070's core count and boosting Cyberpunk 2077 performance by up to 254%.",
-      "NVIDIA GPU unlocking enthusiasts may have just pulled off their most impressive achievement yet, effectively transforming a humble GeForce GTX 1650 into an RTX-capable graphics card through software"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T14:17:22Z",
-    "sources": [
-      {
-        "publisher": "Wccftech",
-        "url": "https://wccftech.com/nvidia-geforce-gtx-1650-goes-rtx-hidden-2304-cuda-cores-rt-tensor-cores-unlocked-cyberpunk-2077-runs-up-to-3-54x-faster/",
-        "tier": 1,
-        "publishedAt": "2026-12-31T14:17:22Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://cdn.wccftech.com/wp-content/uploads/2026/12/1650-Feature.jpg"
-  },
-  {
-    "id": "c_3afe1fd4cb",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "markets",
-      "world"
-    ],
-    "headline": "Nearly 5 million more Trump Accounts received free SpaceX stock",
-    "bullets": [
-      "It took the world's richest man offering my kids free shares in his rocket company to get me to finally claim their Trump Accounts. Your kids can still get f",
-      "It took the world's richest man offering my kids free shares in his rocket company to get me to finally claim their Trump Accounts.",
-      "I'm in good company."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T14:16:21Z",
-    "sources": [
-      {
-        "publisher": "Yahoo Entertainment",
-        "url": "https://finance.yahoo.com/technology/article/nearly-5-million-more-trump-accounts-received-free-spacex-stock-141621325.html",
-        "tier": 1,
-        "publishedAt": "2026-12-31T14:16:21Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://s.yimg.com/lo/mysterio/api/037ebb2abc37d2874f32fd4730af08abeb4593e98a88cbe0381548c597b96393/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Ffe0fe106-dfbf-4f37-892d-4f5dcf629f85"
-  },
-  {
     "id": "c_0df96a9390",
     "kind": "news",
     "language": "en",
@@ -2475,461 +2930,64 @@
     "imageUrl": "https://www.jalopnik.com/img/gallery/after-nearly-destroying-the-iss-boeing-starliner-is-back-and-prepping-for-its-next-nasa-mission/l-intro-1798674146.jpg"
   },
   {
-    "id": "c_95c320c75b",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "tech",
-      "ai"
-    ],
-    "headline": "At $11,500, Is This Classic 1975 Peugeot 604 A Fabuleux Find?",
-    "bullets": [],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T13:25:00Z",
-    "sources": [
-      {
-        "publisher": "Google News",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zRy1QdG9Mei1iYzhUMVNGYURpNnNzSXZ6elNQS01sR2JFbGYwR2dQMW13cTR6cGZ1MGxMSWVWSVRXdk0tS1VKQmpTRWVBVXZpV0pQYlJpT2ZieTd5OS1WSFNQYjRYak1JRzRVQTk4Y25lUms?oc=5",
-        "tier": 1,
-        "publishedAt": "2026-12-31T13:25:00Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": null
-  },
-  {
-    "id": "c_c18062b995",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "world",
-      "geopolitics"
-    ],
-    "headline": "Xi calls on more people in Taiwan to join the ‘reunification’ cause in New Year message",
-    "bullets": [
-      "Chinese President Xi Jinping has called for more people in Taiwan to join the cause of reunification with the island. His New Year message, broadcast Thursday, emphasizes close blood ties and peaceful development. Xi didn't provide a timeline or specific plan",
-      "BEIJING (AP) Chinese President Xi Jinping called on more people in Taiwan to participate in what he called the cause of reunification with the island in his 2027 New Year message broadcast Thursday."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 25,
-    "publishedAt": "2026-12-31T13:04:00Z",
-    "sources": [
-      {
-        "publisher": "Associated Press",
-        "url": "https://apnews.com/article/china-xi-new-year-address-acba983f8ed38049053ad720c378c5ed",
-        "tier": 1,
-        "publishedAt": "2026-12-31T13:04:00Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://dims.apnews.com/dims4/default/2a9e63b/2147483647/strip/true/crop/2288x1525+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F3b%2Fd8%2Fa0ddd39d27d3cd866569fa812c36%2Fd7d31213e239454fbecf49ffe3ce47d5"
-  },
-  {
-    "id": "c_9ce68c1128",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "tech",
-      "ai"
-    ],
-    "headline": "New T’au Empire Supreme Commander spearheads the Great Expansion",
-    "bullets": [
-      "New battlesuits, updated classics, and more revealed for Warhammer 40,000.",
-      "© Copyright Games Workshop Limited 2026.",
-      "GW, Games Workshop, Citadel, White Dwarf, Space Marine, 40K, Warhammer, Warhammer 40,000, the Aquila Double-headed Eagle logo, Warhammer Age of Sigmar, Battle"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T13:02:24Z",
-    "sources": [
-      {
-        "publisher": "Warhammer-community.com",
-        "url": "https://www.warhammer-community.com/articles/jcdkabik/new-tau-empire-supreme-commander-spearheads-the-great-expansion",
-        "tier": 1,
-        "publishedAt": "2026-12-31T13:02:24Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/2-share02-mdf7gygjzq.jpg"
-  },
-  {
-    "id": "c_26a7628cbc",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "markets",
-      "world"
-    ],
-    "headline": "Trump shocks markets with new copper tariffs, causing prices to surge",
-    "bullets": [
-      "Copper prices surged as President Donald Trump rolled out new tariffs, while oil jumped after reports said the president was considering more strikes on Iran.",
-      "The price of copper surged Thursday as President Donald Trump rolled out new tariffs on the industrial metal, while oil also jumped after reports said the president was considering more strikes on Ir"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T13:00:58Z",
-    "sources": [
-      {
-        "publisher": "NBC News",
-        "url": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
-        "tier": 1,
-        "publishedAt": "2026-12-31T13:00:58Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261231-copper-rs-e6be4a.jpg"
-  },
-  {
-    "id": "c_869d6e7198",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "markets",
-      "world"
-    ],
-    "headline": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
-    "bullets": [
-      "The CPI rose 3.7% year over year in November, reinforcing the inflation pressures that prompted the Federal Reserve's September and December rate hikes.",
-      "The resurgence of inflation amid the energy market disruptions caused by the Iran war strained consumers in 2026, spurring the Federal Reserve into a fresh cycle of interest rate hikes that's expecte"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T13:00:00Z",
-    "sources": [
-      {
-        "publisher": "Fox Business",
-        "url": "https://www.foxbusiness.com/economy/inflation-climbed-2026-iran-war-energy-shock-pushed-gas-prices-higher",
-        "tier": 1,
-        "publishedAt": "2026-12-31T13:00:00Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/09/0/0/gas-station-texas.jpg?ve=1&tl=1"
-  },
-  {
-    "id": "c_204fcd3b3b",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "markets",
-      "world"
-    ],
-    "headline": "If I could buy one affordable car to keep for 10 years, it'd be this",
-    "bullets": [
-      "After testing dozens of vehicles, I'd choose the 2027 Honda Civic Hybrid for 10 years of ownership. Here's why.",
-      "Car prices have hit record highs in 2026.",
-      "The average new car price is around $50,000, which is far too expensive for many car buyers."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T12:03:00Z",
-    "sources": [
-      {
-        "publisher": "USA Today",
-        "url": "https://www.usatoday.com/story/cars/shopping/2026/12/31/2027-honda-civic-hybrid-10-year-ownership/93423525007/",
-        "tier": 1,
-        "publishedAt": "2026-12-31T12:03:00Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/03/02/PNAS/88943366007-the-2026-honda-civic-hybrid.jpg?crop=1919,1079,x0,y0&width=1919&height=1079&format=pjpg&auto=webp"
-  },
-  {
-    "id": "c_a35d7b9d38",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "markets",
-      "world"
-    ],
-    "headline": "The best cars Ars Technica drove in 2026",
-    "bullets": [
-      "Here are the vehicles that pushed our buttons this year—in a good way."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T12:00:03Z",
-    "sources": [
-      {
-        "publisher": "Ars Technica",
-        "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
-        "tier": 1,
-        "publishedAt": "2026-12-31T12:00:03Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026-1152x648.jpg"
-  },
-  {
-    "id": "c_aa1603753e",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "tech",
-      "ai"
-    ],
-    "headline": "NYC dog owner’s frying egg on scorching sidewalk video gets repair crew scrambling after his pup burned paws",
-    "bullets": [
-      "Turns out you have to break a few eggs to get things done in the city.",
-      "A Murray Hill man whose dog scorched her paws on a dangerously hot metal sidewalk plate earlier this month spent days trying to"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T12:00:00Z",
-    "sources": [
-      {
-        "publisher": "New York Post",
-        "url": "https://nypost.com/2026/12/31/us-news/nyc-dog-owners-frying-egg-on-scorching-sidewalk-video-gets-repair-crew-scrambling/",
-        "tier": 1,
-        "publishedAt": "2026-12-31T12:00:00Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-wh8g48lfi-1798663152683.jpg?quality=75&strip=all&1798645312&w=1200"
-  },
-  {
-    "id": "c_8a78e54119",
+    "id": "c_e0d335fc16",
     "kind": "news",
     "language": "en",
     "topicTags": [
       "science"
     ],
-    "headline": "Meteor showers, supermoons and eclipses to watch for in 2027",
+    "headline": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
     "bullets": [
-      "Make sure to look up in 2027. Here are the meteor showers, supermoons, eclipses, planets and other celestial events sky-gazers can expect throughout the year.",
-      "Summary The year will feature two solar eclipses, three lunar eclipses and two supermoons.",
-      "A total solar eclipse on August 2 will darken a narrow path across southern Spain, North Af"
+      "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although most of the galaxy's mass is concentra",
+      "JWST image cutouts and profile fits for the source.",
+      "Top row: From left to right, the JWST RGB image (where B = F150W, G = F277W and R = F444W) and individual F150W, F277W, F444W and F770W images with"
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T09:00:21Z",
+    "estimatedSeconds": 26,
+    "publishedAt": "2026-12-31T12:20:01Z",
     "sources": [
       {
-        "publisher": "CNN",
-        "url": "https://www.cnn.com/2026/12/31/science/celestial-events-supermoons-meteor-showers-2027",
+        "publisher": "Phys.Org",
+        "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
         "tier": 1,
-        "publishedAt": "2026-12-31T09:00:21Z"
+        "publishedAt": "2026-12-31T12:20:01Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2178136418.jpg?c=16x9&q=w_800,c_fill"
+    "imageUrl": "https://scx2.b-cdn.net/gfx/news/hires/2026/a-giant-galaxy-at-cosm.jpg"
   },
   {
-    "id": "c_ca17a4b2c8",
+    "id": "c_e66576e0ed",
     "kind": "news",
     "language": "en",
     "topicTags": [
       "science"
     ],
-    "headline": "Breakthrough Lets Physicists 'See' an Atom's Quantum State Without Shining Light on It",
+    "headline": "The Y Chromosome May Be Slowly Vanishing. Is a New Sex Gene The Future of Men?",
     "bullets": [
-      "Qubits are the basic building blocks of quantum computers – the quantum upgrade for the classical bits in everyday computers – but reading qubit atoms is notoriously difficult.",
-      "Qubits are the basic building blocks of quantum computers the quantum upgrade for the classical bits in everyday computers but reading qubit atoms is notoriously difficult.",
-      "It's hard to do quickly"
+      "In 2002, evolutionary biologist Jenny Graves shared a controversial calculation.",
+      "The human Y chromosome, she wrote two years later in a commentary, \"is running out of time.\" The male-determining se"
     ],
     "whyItMatters": null,
     "confidence": "confirmed",
     "risk": "standard",
     "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T05:03:20Z",
+    "publishedAt": "2026-12-31T11:04:38Z",
     "sources": [
       {
         "publisher": "ScienceAlert",
-        "url": "https://www.sciencealert.com/breakthrough-lets-physicists-see-an-atoms-quantum-state-without-shining-light-on-it",
+        "url": "https://www.sciencealert.com/the-y-chromosome-may-be-slowly-vanishing-is-a-new-sex-gene-the-future-of-men",
         "tier": 1,
-        "publishedAt": "2026-12-31T05:03:20Z"
+        "publishedAt": "2026-12-31T11:04:38Z"
       }
     ],
     "disagreement": null,
     "youtubeId": null,
     "channel": null,
-    "imageUrl": "https://www.sciencealert.com/images/2026/12/RydbergAtom-1200x675.jpg"
-  },
-  {
-    "id": "c_78b98daea1",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "science"
-    ],
-    "headline": "Michigan expert says tiny 'snow fleas' make natural antifreeze and recycle dead plants",
-    "bullets": [
-      "The proteins work by attaching to ice crystals as they develop, blocking additional growth.",
-      "Those tiny critters you'll sometimes see jumping across melting snow may look like fleas, but the harmless creatures can help break down dead plants and even make their own antifreeze."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T03:20:00Z",
-    "sources": [
-      {
-        "publisher": "Yahoo Entertainment",
-        "url": "https://www.yahoo.com/news/science/articles/michigan-expert-says-tiny-snow-032000997.html",
-        "tier": 1,
-        "publishedAt": "2026-12-31T03:20:00Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://s.yimg.com/lo/mysterio/api/843bdf8697a0b773f7110dc120e8e19a96d95ac7bb539b87528ac32b13aca1aa/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cool_down_737%2F07089ce37acd3c4449453d7e16866619.jpg"
-  },
-  {
-    "id": "c_bc2c2a593e",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "science"
-    ],
-    "headline": "“It turns the organs inside the ant’s head into an easily digestible mush”",
-    "bullets": [
-      "The female fire ant-decaptitating fly is on a mission to deliver 200-300 eggs within her short life expectancy of just a few days.",
-      "A tiny, hunched-up fly, less than insect; its twitchy and up to no good.",
-      "Pseudacteon tricuspis belongs to a family of flies called Phoridae."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-31T01:12:41Z",
-    "sources": [
-      {
-        "publisher": "Discoverwildlife.com",
-        "url": "https://www.discoverwildlife.com/animal-facts/insects-invertebrates/fire-ant-decapitating-flies",
-        "tier": 1,
-        "publishedAt": "2026-12-31T01:12:41Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/e3275038-36fa-4d51-adb1-85f24d5e7603/thumbnails/85fc8609-2689-493a-bcc5-cdc0b3fd1d5d.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&platform=WEB&w=1200"
-  },
-  {
-    "id": "c_e723136c8a",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "science"
-    ],
-    "headline": "The Largest Ever Scorpion May Be a Crustacean",
-    "bullets": [
-      "Praearcturus gigas, the largest (1 m) ever scorpion that lived during the Early Devonian Period (415 Million years ago, Ma) may actually be a malacostracan crustacean, a new study reveals."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-30T23:59:14Z",
-    "sources": [
-      {
-        "publisher": "Sci.news",
-        "url": "https://www.sci.news/paleontology/praearcturus-gigas-crustacean-15299.html",
-        "tier": 1,
-        "publishedAt": "2026-12-30T23:59:14Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://cdn.sci.news/images/2026/12/image_15299f-Praearcturus-gigas.jpg"
-  },
-  {
-    "id": "c_20858ca909",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "science"
-    ],
-    "headline": "The moon’s influence on Earth might extend to your sleep more than you think",
-    "bullets": [
-      "A new study finds lunar gravity, not moonlight, may push back your bedtime. Tracking 12,597 nights of human sleep and titi monkeys living without moonlight, researchers linked later bedtimes to peak gravitational shifts during full and new moons.",
-      "THE TAKEAWAY A new study links later bedtimes to lunar gravity during full and new moons rather than moonlight alone.",
-      "After analyzing 12,597 nights across Seattle and rural Argentina"
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 22,
-    "publishedAt": "2026-12-30T23:33:00Z",
-    "sources": [
-      {
-        "publisher": "Foxweather.com",
-        "url": "https://www.foxweather.com/earth-space/new-study-analyzes-how-lunar-gravity-impacts-your-sleep",
-        "tier": 1,
-        "publishedAt": "2026-12-30T23:33:00Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://images.foxweather.com/static.foxweather.com/www.foxweather.com/content/uploads/2026/12/1024/512/gettyimages-2239428983.jpg?ve=1&tl=1"
-  },
-  {
-    "id": "c_6a69a2e981",
-    "kind": "news",
-    "language": "en",
-    "topicTags": [
-      "science"
-    ],
-    "headline": "Evolution Keeps Inventing Complex Leaves and Then Gets Rid of Them. Now We Know Why",
-    "bullets": [
-      "Two new studies reveal how the machinery of life can load the evolutionary dice."
-    ],
-    "whyItMatters": null,
-    "confidence": "confirmed",
-    "risk": "standard",
-    "estimatedSeconds": 20,
-    "publishedAt": "2026-12-30T20:22:01Z",
-    "sources": [
-      {
-        "publisher": "ZME Science",
-        "url": "https://www.zmescience.com/science/biology/why-evolution-favors-simple-leaves/",
-        "tier": 1,
-        "publishedAt": "2026-12-30T20:22:01Z"
-      }
-    ],
-    "disagreement": null,
-    "youtubeId": null,
-    "channel": null,
-    "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/Taro_leaf_underside_backlit_by_sun_-_edit.jpg"
+    "imageUrl": "https://www.sciencealert.com/images/2026/12/MansEyeCloseUpRedTones-1200x675.png"
   }
 ]
